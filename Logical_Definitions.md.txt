@@ -1,0 +1,190 @@
+# Logical Definitions and Rules - Smart Beauty & Skincare Advisor (v3)
+
+Ontology: `SmartBeautySkincareAdvisor_v3_24030041.owl` (version 3.0)  
+Reasoner: HermiT 1.4.3.456
+
+The ontology has **45 named classes**, of which **23** are defined classes with an equivalent definition, **6 object properties**, **7 data properties** and **68 named individuals** (20 products, 25 ingredients, 7 brands, 5 skin types, 6 skin concerns, 5 product categories).
+
+Definitions are written in **Manchester syntax**, exactly as Protégé stores them. `some` is the existential restriction ("contains at least one"), `value` is the has-value restriction ("has this exact value"), `min` is a cardinality restriction, `and` is intersection.
+
+## 1. Class hierarchy (asserted)
+
+- **ProductCategory** (product category)
+- **Ingredient** (ingredient)
+  - **ActiveIngredient** (active ingredient)
+    - **UVFilter** (UV filter)
+      - **ChemicalUVFilter** (chemical UV filter)
+      - **MineralUVFilter** (mineral UV filter)
+    - **Antioxidant** (antioxidant)
+    - **BarrierLipid** (barrier lipid)
+    - **ExfoliatingAcid** (exfoliating acid)
+    - **Humectant** (humectant)
+    - **Occlusive** (occlusive)
+    - **Retinoid** (retinoid)
+    - **SebumRegulatingAgent** (sebum-regulating agent)
+    - **SoothingAgent** (soothing agent)
+  - **IrritantIngredient** (irritant ingredient)
+    - **DryingAlcohol** (drying alcohol)
+    - **FragranceIngredient** (fragrance ingredient)
+- **SkinType** (skin type)
+- **SkinConcern** (skin concern)
+- **SkincareProduct** (skincare product)
+  - **AntioxidantContainingProduct** (antioxidant product)
+  - **BarrierLipidContainingProduct** (barrier-repair product)
+  - **StatedForThreeOrMoreSkinTypes** (broad-suitability product)
+  - **Cleanser** (cleanser)
+  - **StatedForOilyAndDrySkin** (combination-skin friendly product)
+  - **ContainsRetinoidOrAcid** (evening routine product)
+  - **ExfoliatingAcidProduct** (exfoliating product)
+  - **FragranceFreeProduct** (fragrance-free product)
+  - **FragranceFreeWithSoothingIngredient** (fragrance-free product with a soothing ingredient)
+  - **FragranceFreeWithAcneActiveIngredient** (fragrance-free product with an acne-active ingredient)
+  - **HumectantContainingProduct** (hydrating product)
+  - **IrritantContainingProduct** (irritant-containing product)
+  - **LeaveOnProduct** (leave-on product)
+  - **Moisturizer** (moisturizer)
+  - **MultiConcernProduct** (multi-concern product)
+  - **LeaveOnWithRetinoidOrAcid** (photo-sensitive product)
+  - **RetinoidProduct** (retinoid product)
+  - **SebumRegulatingProduct** (sebum-control product)
+  - **Serum** (serum)
+  - **Sunscreen** (sunscreen)
+    - **HybridSunscreen** (hybrid sunscreen)
+    - **MineralSunscreen** (mineral sunscreen)
+    - **SunscreenWithSPF50Plus** (sunscreen with SPF 50 or more)
+  - **Treatment** (treatment)
+- **Brand** (brand)
+
+## 2. The classification rules (defined classes)
+
+Each row is one rule: the definition on the left is what HermiT uses, and the sentence explains what a product has to satisfy to be classified. These are the rules that produce the inferred classifications.
+
+| Rule | Class (IRI name) | Label | Manchester definition (equivalentClass) |
+|---|---|---|---|
+| R01 | `Cleanser` | cleanser | `(SkincareProduct and hasCategory value categoryCleanser)` |
+| R02 | `Moisturizer` | moisturizer | `(SkincareProduct and hasCategory value categoryMoisturizer)` |
+| R03 | `Serum` | serum | `(SkincareProduct and hasCategory value categorySerum)` |
+| R04 | `Sunscreen` | sunscreen | `(SkincareProduct and hasCategory value categorySunscreen)` |
+| R05 | `Treatment` | treatment | `(SkincareProduct and hasCategory value categoryTreatment)` |
+| R06 | `RetinoidProduct` | retinoid product | `(SkincareProduct and containsIngredient some Retinoid)` |
+| R07 | `ExfoliatingAcidProduct` | exfoliating product | `(SkincareProduct and containsIngredient some ExfoliatingAcid)` |
+| R08 | `HumectantContainingProduct` | hydrating product | `(SkincareProduct and containsIngredient some Humectant)` |
+| R09 | `AntioxidantContainingProduct` | antioxidant product | `(SkincareProduct and containsIngredient some Antioxidant)` |
+| R10 | `BarrierLipidContainingProduct` | barrier-repair product | `(SkincareProduct and containsIngredient some BarrierLipid)` |
+| R11 | `SebumRegulatingProduct` | sebum-control product | `(SkincareProduct and containsIngredient some SebumRegulatingAgent)` |
+| R12 | `IrritantContainingProduct` | irritant-containing product | `(SkincareProduct and containsIngredient some IrritantIngredient)` |
+| R13 | `FragranceFreeProduct` | fragrance-free product | `(SkincareProduct and fragranceFree value true)` |
+| R14 | `ContainsRetinoidOrAcid` | evening routine product | `(SkincareProduct and containsIngredient some (Retinoid or ExfoliatingAcid))` |
+| R15 | `LeaveOnWithRetinoidOrAcid` | photo-sensitive product | `(LeaveOnProduct and (RetinoidProduct or ExfoliatingAcidProduct))` |
+| R16 | `FragranceFreeWithSoothingIngredient` | fragrance-free product with a soothing ingredient | `(SkincareProduct and FragranceFreeProduct and containsIngredient some SoothingAgent)` |
+| R17 | `FragranceFreeWithAcneActiveIngredient` | fragrance-free product with an acne-active ingredient | `(SkincareProduct and SebumRegulatingProduct and FragranceFreeProduct and (containsIngredient value SalicylicAcid or containsIngredient value ZincPCA))` |
+| R18 | `MultiConcernProduct` | multi-concern product | `(SkincareProduct and targetsConcern min 2 SkinConcern)` |
+| R19 | `StatedForThreeOrMoreSkinTypes` | broad-suitability product | `(SkincareProduct and suitableForSkinType min 3 SkinType)` |
+| R20 | `StatedForOilyAndDrySkin` | combination-skin friendly product | `(SkincareProduct and suitableForSkinType value oilySkin and suitableForSkinType value drySkin)` |
+| R21 | `MineralSunscreen` | mineral sunscreen | `(Sunscreen and containsIngredient some MineralUVFilter)` |
+| R22 | `HybridSunscreen` | hybrid sunscreen | `(Sunscreen and containsIngredient some MineralUVFilter and containsIngredient some ChemicalUVFilter)` |
+| R23 | `SunscreenWithSPF50Plus` | sunscreen with SPF 50 or more | `(Sunscreen and SPFValue some xsd:integer[xsd:minInclusive 50])` |
+
+### What each rule means
+
+- **R01 `Cleanser`** - A product whose category is `categoryCleanser` is a cleanser. The two directions hold: asserting the class derives the category, asserting the category derives the class.
+- **R02 `Moisturizer`** - Same pattern as Cleanser, on `categoryMoisturizer`.
+- **R03 `Serum`** - Same pattern, on `categorySerum`.
+- **R04 `Sunscreen`** - Same pattern, on `categorySunscreen`.
+- **R05 `Treatment`** - Same pattern, on `categoryTreatment`.
+- **R06 `RetinoidProduct`** - A product that contains at least one ingredient of class `Retinoid`. Retinol is the only individual of that class in this dataset.
+- **R07 `ExfoliatingAcidProduct`** - A product that contains at least one `ExfoliatingAcid` (glycolic, lactic or salicylic acid).
+- **R08 `HumectantContainingProduct`** - A product that contains at least one `Humectant` (glycerin, hyaluronic acid, panthenol).
+- **R09 `AntioxidantContainingProduct`** - A product that contains at least one `Antioxidant` (tocopherol, green tea extract).
+- **R10 `BarrierLipidContainingProduct`** - A product that contains at least one `BarrierLipid` (ceramide NP, cholesterol, panthenol).
+- **R11 `SebumRegulatingProduct`** - A product that contains at least one `SebumRegulatingAgent` (niacinamide, salicylic acid, zinc PCA).
+- **R12 `IrritantContainingProduct`** - A product whose ingredient list contains a `FragranceIngredient` or a `DryingAlcohol`.
+- **R13 `FragranceFreeProduct`** - A product whose `fragranceFree` data property is `true`. This is the only rule that reads a boolean instead of an ingredient.
+- **R14 `ContainsRetinoidOrAcid`** - A product that contains a retinoid **or** an exfoliating acid, whatever its category. This is the "evening routine" rule: it also catches a cleanser or a toner, not only leave-on products.
+- **R15 `LeaveOnWithRetinoidOrAcid`** - A leave-on product that is a retinoid product or an exfoliating product. It adds the leave-on condition to the previous rule, which is why it is the stricter of the two.
+- **R16 `FragranceFreeWithSoothingIngredient`** - A fragrance-free product that also contains a `SoothingAgent` (panthenol, niacinamide, green tea). It is the intersection of two other defined classes, so it needs both rules to fire.
+- **R17 `FragranceFreeWithAcneActiveIngredient`** - A fragrance-free sebum-control product that contains salicylic acid or zinc PCA. Three conditions: fragrance-free, sebum-control, and one specific acne-active ingredient.
+- **R18 `MultiConcernProduct`** - A product that targets at least two `SkinConcern` values. This is a cardinality restriction on an object property.
+- **R19 `StatedForThreeOrMoreSkinTypes`** - A product the brand states for at least three skin types. Cardinality restriction on `suitableForSkinType`.
+- **R20 `StatedForOilyAndDrySkin`** - A product stated for oily skin and for dry skin at the same time, i.e. the brand claims it works on both ends of the range. The class also carries the subclass axiom `inferredSkinTypeAssociation value combinationSkin`, so every member is automatically associated with combination skin.
+- **R21 `MineralSunscreen`** - A sunscreen that contains at least one mineral UV filter (zinc oxide or titanium dioxide).
+- **R22 `HybridSunscreen`** - A sunscreen that contains a mineral UV filter **and** a chemical UV filter. Note this is a subcase of mineral sunscreen in the hierarchy: a hybrid product is also a mineral sunscreen.
+- **R23 `SunscreenWithSPF50Plus`** - A sunscreen whose `SPFValue` is an integer greater than or equal to 50. This is the only rule that puts a facet (`xsd:minInclusive`) on a data property.
+
+Two more subclass axioms that carry a conclusion without a definition of their own:
+
+| Class | Label | SubClassOf (axiom) |
+|---|---|---|
+| `SebumRegulatingProduct` | sebum-control product | `inferredSkinTypeAssociation value oilySkin` |
+| `BarrierLipidContainingProduct` | barrier-repair product | `inferredSkinTypeAssociation value drySkin` |
+| `StatedForOilyAndDrySkin` | combination-skin friendly product | `inferredSkinTypeAssociation value combinationSkin` |
+| `FragranceFreeWithSoothingIngredient` | fragrance-free product with a soothing ingredient | `inferredSkinTypeAssociation value sensitiveSkin` |
+
+## 3. Object properties
+
+| Property | Label | Domain | Range | Note |
+|---|---|---|---|---|
+| `hasCategory` | has product category | `SkincareProduct` | `ProductCategory` | Inferred from the asserted product class; the class can also be derived back from it. |
+| `inferredSkinTypeAssociation` | inferred skin-type association | `SkincareProduct` | `SkinType` | Never asserted on an individual: every value is derived by the rules in section 6. |
+| `containsIngredient` | contains ingredient | `SkincareProduct` | `Ingredient` | Tracked ingredient present in the brand's INCI list for the product. |
+| `suitableForSkinType` | suitable for skin type (stated by the brand) | `SkincareProduct` | `SkinType` | Only values that the brand states on its own product page. Machine conclusions go to inferredSkinTypeAssociation. |
+| `targetsConcern` | targets skin concern | `SkincareProduct` | `SkinConcern` |  |
+| `manufacturedBy` | manufactured by | `SkincareProduct` | `Brand` |  |
+
+## 4. Data properties
+
+| Property | Domain | Range | Note |
+|---|---|---|---|
+| `productName` | `SkincareProduct` | `xsd:string` | Commercial product name. |
+| `fragranceFree` | `SkincareProduct` | `xsd:boolean` | True when the full INCI list on the brand page contains no fragrance/parfum. |
+| `productDescription` | `SkincareProduct` | `xsd:string` | Short factual description taken from the brand page. |
+| `sourceCheckedOn` | `SkincareProduct` | `xsd:string` | Date the brand page was read, as an ISO 8601 date string (YYYY-MM-DD). xsd:date is not in the OWL 2 datatype map, so a string is used to keep the ontology inside OWL 2 DL. |
+| `price` | `SkincareProduct` | `xsd:decimal` | Price in USD as displayed on the brand page on sourceCheckedOn; omitted when the page shows no price. |
+| `SPFValue` | `SkincareProduct` | `xsd:integer` | Sun protection factor as printed on the product. |
+| `priceCurrency` | `SkincareProduct` | `xsd:string` | ISO 4217 code of the currency the price is shown in on the brand page (USD for all priced products, checked 2026-12-12). |
+
+## 5. Disjointness axioms
+
+Disjointness is what stops the reasoner from putting one individual in two incompatible groups, and it is what would make a contradictory edit show up as an inconsistency instead of passing silently.
+
+1. `Cleanser`, `Moisturizer`, `Sunscreen`, `Serum`, `Treatment` are pairwise disjoint.
+2. `SkincareProduct`, `Ingredient`, `Brand`, `SkinType`, `SkinConcern`, `ProductCategory` are pairwise disjoint.
+
+Individual-level disjointness (declared with `owl:disjointWith` on the classes):
+- `FragranceIngredient` (fragrance ingredient) is disjoint with `DryingAlcohol` (drying alcohol)
+- `ActiveIngredient` (active ingredient) is disjoint with `IrritantIngredient` (irritant ingredient)
+- `Cleanser` (cleanser) is disjoint with `LeaveOnProduct` (leave-on product)
+- `MineralUVFilter` (mineral UV filter) is disjoint with `ChemicalUVFilter` (chemical UV filter)
+
+## 6. Rules in plain IF / THEN form
+
+The same rules written the way they would be said out loud, for the discussion:
+
+| Rule | IF | THEN |
+|---|---|---|
+| R01-R05 | The product has a category value of cleanser / moisturizer / serum / sunscreen / treatment. | It is a Cleanser / Moisturizer / Serum / Sunscreen / Treatment. (And in the other direction: a product asserted as one of those classes gets the matching category value.) |
+| R06 | The product contains at least one ingredient that is a Retinoid. | It is a retinoid product. |
+| R07 | The product contains at least one ExfoliatingAcid. | It is an exfoliating product. |
+| R08 | The product contains at least one Humectant. | It is a hydrating product. |
+| R09 | The product contains at least one Antioxidant. | It is an antioxidant product. |
+| R10 | The product contains at least one BarrierLipid. | It is a barrier-repair product. |
+| R11 | The product contains at least one SebumRegulatingAgent. | It is a sebum-control product. |
+| R12 | The product contains a FragranceIngredient or a DryingAlcohol. | It is an irritant-containing product. |
+| R13 | The product has fragranceFree = true. | It is a fragrance-free product. |
+| R14 | The product contains a Retinoid or an ExfoliatingAcid. | It is an evening routine product. |
+| R15 | The product is leave-on and it is a retinoid product or an exfoliating product. | It is a photo-sensitive product. |
+| R16 | The product is fragrance-free and contains a SoothingAgent. | It is a fragrance-free product with a soothing ingredient. |
+| R17 | The product is fragrance-free, is a sebum-control product, and contains salicylic acid or zinc PCA. | It is a fragrance-free product with an acne-active ingredient. |
+| R18 | The product targets two or more SkinConcern values. | It is a multi-concern product. |
+| R19 | The brand states the product for three or more SkinType values. | It is a broad-suitability product. |
+| R20 | The brand states the product for oily skin and for dry skin. | It is a combination-skin friendly product, and it is associated with combination skin. |
+| R21 | The sunscreen contains a MineralUVFilter. | It is a mineral sunscreen. |
+| R22 | The sunscreen contains a MineralUVFilter and a ChemicalUVFilter. | It is a hybrid sunscreen. |
+| R23 | The sunscreen has SPFValue >= 50. | It is a sunscreen with SPF 50 or more. |
+
+## 7. Why the ontology stays in OWL 2 DL
+
+- `sourceCheckedOn` is `xsd:string` and not `xsd:date`, because `xsd:date` is not in the OWL 2 datatype map; using it would push the file outside OWL 2 DL and HermiT would complain.
+- Every property has an explicit domain and range, so the reasoner can type a subject from the property it uses. `SkincareProduct` and `Ingredient` are disjoint, so a product used where an ingredient belongs would come out as an inconsistency instead of passing silently.
+- Skin types, concerns and categories are **individuals**, not subclasses, so a product can be described with `value` restrictions without inventing a class per value.
+- The stated skin type (`suitableForSkinType`) and the machine conclusion (`inferredSkinTypeAssociation`) are kept in two separate properties, so the source data is never confused with what the reasoner worked out.

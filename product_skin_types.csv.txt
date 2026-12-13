@@ -1,0 +1,43 @@
+product_id,product_name,skin_type_id,skin_type_id_label
+ceraVeAcneControlGel,CeraVe Acne Control Gel,oilySkin,oily skin
+ceraVeHydratingFacialCleanser,CeraVe Hydrating Facial Cleanser,normalSkin,normal skin
+ceraVeHydratingFacialCleanser,CeraVe Hydrating Facial Cleanser,drySkin,dry skin
+ceraVeHydratingMineralSunscreen50,CeraVe Hydrating Mineral Sunscreen SPF 50,oilySkin,oily skin
+ceraVeHydratingMineralSunscreen50,CeraVe Hydrating Mineral Sunscreen SPF 50,drySkin,dry skin
+ceraVeHydratingMineralSunscreen50,CeraVe Hydrating Mineral Sunscreen SPF 50,combinationSkin,combination skin
+ceraVeHydratingMineralSunscreen50,CeraVe Hydrating Mineral Sunscreen SPF 50,normalSkin,normal skin
+ceraVeHydratingMineralSunscreen50,CeraVe Hydrating Mineral Sunscreen SPF 50,sensitiveSkin,sensitive skin
+ceraVeMoisturizingCream,CeraVe Moisturizing Cream,normalSkin,normal skin
+ceraVeMoisturizingCream,CeraVe Moisturizing Cream,drySkin,dry skin
+ceraVePmFacialMoisturizingLotion,CeraVe PM Facial Moisturizing Lotion,normalSkin,normal skin
+ceraVePmFacialMoisturizingLotion,CeraVe PM Facial Moisturizing Lotion,drySkin,dry skin
+ceraVePmFacialMoisturizingLotion,CeraVe PM Facial Moisturizing Lotion,combinationSkin,combination skin
+ceraVePmFacialMoisturizingLotion,CeraVe PM Facial Moisturizing Lotion,oilySkin,oily skin
+ceraVePmFacialMoisturizingLotion,CeraVe PM Facial Moisturizing Lotion,sensitiveSkin,sensitive skin
+cetaphilGentleSkinCleanser,Cetaphil Gentle Skin Cleanser,drySkin,dry skin
+cetaphilGentleSkinCleanser,Cetaphil Gentle Skin Cleanser,normalSkin,normal skin
+cetaphilGentleSkinCleanser,Cetaphil Gentle Skin Cleanser,sensitiveSkin,sensitive skin
+cetaphilMoisturizingCream,Cetaphil Moisturizing Cream,drySkin,dry skin
+cetaphilMoisturizingCream,Cetaphil Moisturizing Cream,sensitiveSkin,sensitive skin
+eltaMdUvClear46,EltaMD UV Clear Broad-Spectrum SPF 46,sensitiveSkin,sensitive skin
+laRochePosayAntheliosMeltInMilk60,La Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60,oilySkin,oily skin
+laRochePosayAntheliosMeltInMilk60,La Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60,drySkin,dry skin
+laRochePosayAntheliosMeltInMilk60,La Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60,combinationSkin,combination skin
+laRochePosayAntheliosMeltInMilk60,La Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60,normalSkin,normal skin
+laRochePosayAntheliosMeltInMilk60,La Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60,sensitiveSkin,sensitive skin
+laRochePosayTolerianeDoubleRepair,La Roche-Posay Toleriane Double Repair Face Moisturizer,oilySkin,oily skin
+laRochePosayTolerianeDoubleRepair,La Roche-Posay Toleriane Double Repair Face Moisturizer,drySkin,dry skin
+laRochePosayTolerianeDoubleRepair,La Roche-Posay Toleriane Double Repair Face Moisturizer,combinationSkin,combination skin
+laRochePosayTolerianeDoubleRepair,La Roche-Posay Toleriane Double Repair Face Moisturizer,normalSkin,normal skin
+laRochePosayTolerianeDoubleRepair,La Roche-Posay Toleriane Double Repair Face Moisturizer,sensitiveSkin,sensitive skin
+laRochePosayTolerianeHydratingCleanser,La Roche-Posay Toleriane Hydrating Gentle Cleanser,combinationSkin,combination skin
+laRochePosayTolerianeHydratingCleanser,La Roche-Posay Toleriane Hydrating Gentle Cleanser,drySkin,dry skin
+laRochePosayTolerianeHydratingCleanser,La Roche-Posay Toleriane Hydrating Gentle Cleanser,sensitiveSkin,sensitive skin
+laRochePosayTolerianeHydratingCleanser,La Roche-Posay Toleriane Hydrating Gentle Cleanser,normalSkin,normal skin
+neutrogenaHydroBoostWaterGel,Neutrogena Hydro Boost Water Gel,normalSkin,normal skin
+neutrogenaHydroBoostWaterGel,Neutrogena Hydro Boost Water Gel,oilySkin,oily skin
+neutrogenaHydroBoostWaterGel,Neutrogena Hydro Boost Water Gel,combinationSkin,combination skin
+paulasChoice2BhaLiquidExfoliant,Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant,normalSkin,normal skin
+paulasChoice2BhaLiquidExfoliant,Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant,oilySkin,oily skin
+paulasChoice2BhaLiquidExfoliant,Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant,combinationSkin,combination skin
+theOrdinaryRetinol05Squalane,The Ordinary Retinol 0.5% in Squalane,drySkin,dry skin

@@ -1,0 +1,6 @@
+category_id,category_name,product_class_derived_from_it
+categoryCleanser,cleanser,Cleanser
+categoryMoisturizer,moisturizer,Moisturizer
+categorySerum,serum,Serum
+categorySunscreen,sunscreen,Sunscreen
+categoryTreatment,treatment,Treatment

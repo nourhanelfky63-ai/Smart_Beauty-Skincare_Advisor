@@ -1,0 +1,6 @@
+skin_type_id,skin_type_name
+combinationSkin,combination skin
+drySkin,dry skin
+normalSkin,normal skin
+oilySkin,oily skin
+sensitiveSkin,sensitive skin

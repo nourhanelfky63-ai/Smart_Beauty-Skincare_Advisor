@@ -1,0 +1,102 @@
+product_id,product_name,ingredient_id,ingredient_id_label
+ceraVeAcneControlGel,CeraVe Acne Control Gel,SalicylicAcid,salicylic acid (BHA)
+ceraVeAcneControlGel,CeraVe Acne Control Gel,Glycerin,glycerin
+ceraVeAcneControlGel,CeraVe Acne Control Gel,Niacinamide,niacinamide (vitamin B3)
+ceraVeAcneControlGel,CeraVe Acne Control Gel,CeramideNP,ceramide NP
+ceraVeAcneControlGel,CeraVe Acne Control Gel,HyaluronicAcid,hyaluronic acid (sodium hyaluronate)
+ceraVeAcneControlGel,CeraVe Acne Control Gel,Cholesterol,cholesterol
+ceraVeAcneControlGel,CeraVe Acne Control Gel,GlycolicAcid,glycolic acid (AHA)
+ceraVeAcneControlGel,CeraVe Acne Control Gel,LacticAcid,lactic acid (AHA)
+ceraVeHydratingFacialCleanser,CeraVe Hydrating Facial Cleanser,Glycerin,glycerin
+ceraVeHydratingFacialCleanser,CeraVe Hydrating Facial Cleanser,HyaluronicAcid,hyaluronic acid (sodium hyaluronate)
+ceraVeHydratingFacialCleanser,CeraVe Hydrating Facial Cleanser,CeramideNP,ceramide NP
+ceraVeHydratingFacialCleanser,CeraVe Hydrating Facial Cleanser,Cholesterol,cholesterol
+ceraVeHydratingFacialCleanser,CeraVe Hydrating Facial Cleanser,Tocopherol,tocopherol (vitamin E)
+ceraVeHydratingMineralSunscreen50,CeraVe Hydrating Mineral Sunscreen SPF 50,ZincOxide,zinc oxide
+ceraVeHydratingMineralSunscreen50,CeraVe Hydrating Mineral Sunscreen SPF 50,TitaniumDioxide,titanium dioxide
+ceraVeHydratingMineralSunscreen50,CeraVe Hydrating Mineral Sunscreen SPF 50,Niacinamide,niacinamide (vitamin B3)
+ceraVeHydratingMineralSunscreen50,CeraVe Hydrating Mineral Sunscreen SPF 50,CeramideNP,ceramide NP
+ceraVeHydratingMineralSunscreen50,CeraVe Hydrating Mineral Sunscreen SPF 50,HyaluronicAcid,hyaluronic acid (sodium hyaluronate)
+ceraVeHydratingMineralSunscreen50,CeraVe Hydrating Mineral Sunscreen SPF 50,Cholesterol,cholesterol
+ceraVeHydratingMineralSunscreen50,CeraVe Hydrating Mineral Sunscreen SPF 50,Panthenol,panthenol (vitamin B5)
+ceraVeHydratingMineralSunscreen50,CeraVe Hydrating Mineral Sunscreen SPF 50,Tocopherol,tocopherol (vitamin E)
+ceraVeMoisturizingCream,CeraVe Moisturizing Cream,Glycerin,glycerin
+ceraVeMoisturizingCream,CeraVe Moisturizing Cream,HyaluronicAcid,hyaluronic acid (sodium hyaluronate)
+ceraVeMoisturizingCream,CeraVe Moisturizing Cream,CeramideNP,ceramide NP
+ceraVeMoisturizingCream,CeraVe Moisturizing Cream,Cholesterol,cholesterol
+ceraVeMoisturizingCream,CeraVe Moisturizing Cream,Petrolatum,petrolatum
+ceraVeMoisturizingCream,CeraVe Moisturizing Cream,Dimethicone,dimethicone
+ceraVeMoisturizingCream,CeraVe Moisturizing Cream,Tocopherol,tocopherol (vitamin E)
+ceraVePmFacialMoisturizingLotion,CeraVe PM Facial Moisturizing Lotion,Glycerin,glycerin
+ceraVePmFacialMoisturizingLotion,CeraVe PM Facial Moisturizing Lotion,Niacinamide,niacinamide (vitamin B3)
+ceraVePmFacialMoisturizingLotion,CeraVe PM Facial Moisturizing Lotion,CeramideNP,ceramide NP
+ceraVePmFacialMoisturizingLotion,CeraVe PM Facial Moisturizing Lotion,Cholesterol,cholesterol
+ceraVePmFacialMoisturizingLotion,CeraVe PM Facial Moisturizing Lotion,HyaluronicAcid,hyaluronic acid (sodium hyaluronate)
+ceraVePmFacialMoisturizingLotion,CeraVe PM Facial Moisturizing Lotion,Dimethicone,dimethicone
+ceraVeResurfacingRetinolSerum,CeraVe Resurfacing Retinol Serum,Retinol,retinol
+ceraVeResurfacingRetinolSerum,CeraVe Resurfacing Retinol Serum,Niacinamide,niacinamide (vitamin B3)
+ceraVeResurfacingRetinolSerum,CeraVe Resurfacing Retinol Serum,CeramideNP,ceramide NP
+ceraVeResurfacingRetinolSerum,CeraVe Resurfacing Retinol Serum,Cholesterol,cholesterol
+ceraVeResurfacingRetinolSerum,CeraVe Resurfacing Retinol Serum,HyaluronicAcid,hyaluronic acid (sodium hyaluronate)
+ceraVeResurfacingRetinolSerum,CeraVe Resurfacing Retinol Serum,Dimethicone,dimethicone
+cetaphilGentleSkinCleanser,Cetaphil Gentle Skin Cleanser,Glycerin,glycerin
+cetaphilGentleSkinCleanser,Cetaphil Gentle Skin Cleanser,Panthenol,panthenol (vitamin B5)
+cetaphilGentleSkinCleanser,Cetaphil Gentle Skin Cleanser,Niacinamide,niacinamide (vitamin B3)
+cetaphilMoisturizingCream,Cetaphil Moisturizing Cream,Glycerin,glycerin
+cetaphilMoisturizingCream,Cetaphil Moisturizing Cream,Petrolatum,petrolatum
+cetaphilMoisturizingCream,Cetaphil Moisturizing Cream,Dimethicone,dimethicone
+cetaphilMoisturizingCream,Cetaphil Moisturizing Cream,Panthenol,panthenol (vitamin B5)
+cetaphilMoisturizingCream,Cetaphil Moisturizing Cream,Niacinamide,niacinamide (vitamin B3)
+cetaphilMoisturizingCream,Cetaphil Moisturizing Cream,Tocopherol,tocopherol (vitamin E)
+eltaMdUvClear46,EltaMD UV Clear Broad-Spectrum SPF 46,ZincOxide,zinc oxide
+eltaMdUvClear46,EltaMD UV Clear Broad-Spectrum SPF 46,Octinoxate,octinoxate
+eltaMdUvClear46,EltaMD UV Clear Broad-Spectrum SPF 46,Niacinamide,niacinamide (vitamin B3)
+eltaMdUvClear46,EltaMD UV Clear Broad-Spectrum SPF 46,HyaluronicAcid,hyaluronic acid (sodium hyaluronate)
+eltaMdUvClear46,EltaMD UV Clear Broad-Spectrum SPF 46,Tocopherol,tocopherol (vitamin E)
+eltaMdUvSport50,EltaMD UV Sport Broad-Spectrum SPF 50+,ZincOxide,zinc oxide
+eltaMdUvSport50,EltaMD UV Sport Broad-Spectrum SPF 50+,Octinoxate,octinoxate
+eltaMdUvSport50,EltaMD UV Sport Broad-Spectrum SPF 50+,Octisalate,octisalate
+eltaMdUvSport50,EltaMD UV Sport Broad-Spectrum SPF 50+,Tocopherol,tocopherol (vitamin E)
+laRochePosayAntheliosMeltInMilk60,La Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60,Avobenzone,avobenzone
+laRochePosayAntheliosMeltInMilk60,La Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60,Homosalate,homosalate
+laRochePosayAntheliosMeltInMilk60,La Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60,Octisalate,octisalate
+laRochePosayAntheliosMeltInMilk60,La Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60,Octocrylene,octocrylene
+laRochePosayAntheliosMeltInMilk60,La Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60,AlcoholDenat,alcohol denat. (denatured alcohol)
+laRochePosayAntheliosMeltInMilk60,La Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60,Glycerin,glycerin
+laRochePosayAntheliosMeltInMilk60,La Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60,Dimethicone,dimethicone
+laRochePosayAntheliosMeltInMilk60,La Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60,Tocopherol,tocopherol (vitamin E)
+laRochePosayTolerianeDoubleRepair,La Roche-Posay Toleriane Double Repair Face Moisturizer,Glycerin,glycerin
+laRochePosayTolerianeDoubleRepair,La Roche-Posay Toleriane Double Repair Face Moisturizer,Squalane,squalane
+laRochePosayTolerianeDoubleRepair,La Roche-Posay Toleriane Double Repair Face Moisturizer,Dimethicone,dimethicone
+laRochePosayTolerianeDoubleRepair,La Roche-Posay Toleriane Double Repair Face Moisturizer,Niacinamide,niacinamide (vitamin B3)
+laRochePosayTolerianeDoubleRepair,La Roche-Posay Toleriane Double Repair Face Moisturizer,CeramideNP,ceramide NP
+laRochePosayTolerianeHydratingCleanser,La Roche-Posay Toleriane Hydrating Gentle Cleanser,Glycerin,glycerin
+laRochePosayTolerianeHydratingCleanser,La Roche-Posay Toleriane Hydrating Gentle Cleanser,CeramideNP,ceramide NP
+laRochePosayTolerianeHydratingCleanser,La Roche-Posay Toleriane Hydrating Gentle Cleanser,Niacinamide,niacinamide (vitamin B3)
+laRochePosayTolerianeHydratingCleanser,La Roche-Posay Toleriane Hydrating Gentle Cleanser,Panthenol,panthenol (vitamin B5)
+laRochePosayTolerianeHydratingCleanser,La Roche-Posay Toleriane Hydrating Gentle Cleanser,Tocopherol,tocopherol (vitamin E)
+neutrogenaHydroBoostWaterGel,Neutrogena Hydro Boost Water Gel,Glycerin,glycerin
+neutrogenaHydroBoostWaterGel,Neutrogena Hydro Boost Water Gel,HyaluronicAcid,hyaluronic acid (sodium hyaluronate)
+neutrogenaHydroBoostWaterGel,Neutrogena Hydro Boost Water Gel,Dimethicone,dimethicone
+neutrogenaHydroBoostWaterGel,Neutrogena Hydro Boost Water Gel,Fragrance,fragrance (parfum)
+neutrogenaRapidWrinkleRepairNightMoisturizer,Neutrogena Rapid Wrinkle Repair Retinol Night Moisturizer,Retinol,retinol
+neutrogenaRapidWrinkleRepairNightMoisturizer,Neutrogena Rapid Wrinkle Repair Retinol Night Moisturizer,Glycerin,glycerin
+neutrogenaRapidWrinkleRepairNightMoisturizer,Neutrogena Rapid Wrinkle Repair Retinol Night Moisturizer,Dimethicone,dimethicone
+neutrogenaRapidWrinkleRepairNightMoisturizer,Neutrogena Rapid Wrinkle Repair Retinol Night Moisturizer,HyaluronicAcid,hyaluronic acid (sodium hyaluronate)
+neutrogenaRapidWrinkleRepairNightMoisturizer,Neutrogena Rapid Wrinkle Repair Retinol Night Moisturizer,Fragrance,fragrance (parfum)
+neutrogenaUltraSheerDryTouch70,Neutrogena Ultra Sheer Dry-Touch Sunscreen SPF 70,Avobenzone,avobenzone
+neutrogenaUltraSheerDryTouch70,Neutrogena Ultra Sheer Dry-Touch Sunscreen SPF 70,Homosalate,homosalate
+neutrogenaUltraSheerDryTouch70,Neutrogena Ultra Sheer Dry-Touch Sunscreen SPF 70,Octisalate,octisalate
+neutrogenaUltraSheerDryTouch70,Neutrogena Ultra Sheer Dry-Touch Sunscreen SPF 70,Octocrylene,octocrylene
+neutrogenaUltraSheerDryTouch70,Neutrogena Ultra Sheer Dry-Touch Sunscreen SPF 70,Fragrance,fragrance (parfum)
+neutrogenaUltraSheerDryTouch70,Neutrogena Ultra Sheer Dry-Touch Sunscreen SPF 70,Dimethicone,dimethicone
+neutrogenaUltraSheerDryTouch70,Neutrogena Ultra Sheer Dry-Touch Sunscreen SPF 70,Tocopherol,tocopherol (vitamin E)
+paulasChoice2BhaLiquidExfoliant,Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant,SalicylicAcid,salicylic acid (BHA)
+paulasChoice2BhaLiquidExfoliant,Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant,GreenTeaExtract,camellia oleifera (green tea) leaf extract
+theOrdinaryHyaluronicAcid2B5,The Ordinary Hyaluronic Acid 2% + B5,HyaluronicAcid,hyaluronic acid (sodium hyaluronate)
+theOrdinaryHyaluronicAcid2B5,The Ordinary Hyaluronic Acid 2% + B5,Panthenol,panthenol (vitamin B5)
+theOrdinaryHyaluronicAcid2B5,The Ordinary Hyaluronic Acid 2% + B5,Glycerin,glycerin
+theOrdinaryNiacinamide10Zinc1,The Ordinary Niacinamide 10% + Zinc 1%,Niacinamide,niacinamide (vitamin B3)
+theOrdinaryNiacinamide10Zinc1,The Ordinary Niacinamide 10% + Zinc 1%,ZincPCA,zinc PCA
+theOrdinaryRetinol05Squalane,The Ordinary Retinol 0.5% in Squalane,Retinol,retinol
+theOrdinaryRetinol05Squalane,The Ordinary Retinol 0.5% in Squalane,Squalane,squalane

@@ -1,0 +1,26 @@
+ingredient_id,ingredient_name,ingredient_classes,used_in_products
+AlcoholDenat,alcohol denat. (denatured alcohol),DryingAlcohol; IrritantIngredient,1
+Avobenzone,avobenzone,ActiveIngredient; ChemicalUVFilter,2
+GreenTeaExtract,camellia oleifera (green tea) leaf extract,ActiveIngredient; Antioxidant; SoothingAgent,1
+CeramideNP,ceramide NP,ActiveIngredient; BarrierLipid,8
+Cholesterol,cholesterol,ActiveIngredient; BarrierLipid,6
+Dimethicone,dimethicone,ActiveIngredient; Occlusive,9
+Fragrance,fragrance (parfum),FragranceIngredient; IrritantIngredient,3
+Glycerin,glycerin,ActiveIngredient; Humectant,12
+GlycolicAcid,glycolic acid (AHA),ActiveIngredient; ExfoliatingAcid,1
+Homosalate,homosalate,ActiveIngredient; ChemicalUVFilter,2
+HyaluronicAcid,hyaluronic acid (sodium hyaluronate),ActiveIngredient; Humectant,10
+LacticAcid,lactic acid (AHA),ActiveIngredient; ExfoliatingAcid,1
+Niacinamide,niacinamide (vitamin B3),ActiveIngredient; SebumRegulatingAgent; SoothingAgent,10
+Octinoxate,octinoxate,ActiveIngredient; ChemicalUVFilter,2
+Octisalate,octisalate,ActiveIngredient; ChemicalUVFilter,3
+Octocrylene,octocrylene,ActiveIngredient; ChemicalUVFilter,2
+Panthenol,panthenol (vitamin B5),ActiveIngredient; BarrierLipid; Humectant; SoothingAgent,5
+Petrolatum,petrolatum,ActiveIngredient; Occlusive,2
+Retinol,retinol,ActiveIngredient; Retinoid,3
+SalicylicAcid,salicylic acid (BHA),ActiveIngredient; ExfoliatingAcid; SebumRegulatingAgent,2
+Squalane,squalane,ActiveIngredient; Occlusive,2
+TitaniumDioxide,titanium dioxide,ActiveIngredient; MineralUVFilter,1
+Tocopherol,tocopherol (vitamin E),ActiveIngredient; Antioxidant,9
+ZincPCA,zinc PCA,ActiveIngredient; SebumRegulatingAgent,1
+ZincOxide,zinc oxide,ActiveIngredient; MineralUVFilter,3

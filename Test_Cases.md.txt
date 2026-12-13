@@ -1,0 +1,113 @@
+# Test Cases - Smart Beauty & Skincare Advisor (v3)
+
+Ontology under test: `SmartBeautySkincareAdvisor_v3_24030041.owl` (version 3.0)  
+Test copy: `SmartBeautySkincareAdvisor_v3_Test_24030041.owl`  
+Environment: Protégé 5.6.9 with HermiT 1.4.3.456  
+Date: 12 December 2026
+
+Eight test cases. Each one is written as Input / Expected / Actual / Result. Every result below comes from running HermiT on the delivered files; T3 was run in Protégé with screenshots, and the other cases were re-run with HermiT on the same files when this package was put together, so the numbers here are the numbers the reasoner actually produced.
+
+| # | Test | Expected | Actual | Result |
+|---|---|---|---|---|
+| T1 | Load the ontology and start HermiT | Ontology consistent, no error, no unsatisfiable class | Consistent, 45 classes and 68 individuals classified, no unsatisfiable class | PASS |
+| T2 | DL query `'cleanser'` | 3 cleansers | 3 cleansers | PASS |
+| T3 | Remove Retinol from CeraVe Resurfacing Retinol Serum | The inferred retinoid classifications disappear | The three inferred classifications disappeared (3 products to 2) | PASS |
+| T4 | DL query `'sebum-control product'` | The CeraVe retinol serum is in it although the brand page states no skin type for it | 11 products, the CeraVe serum among them | PASS |
+| T5 | DL query `'sunscreen with SPF 50 or more'` | Only sunscreens at 50 or above; the SPF 46 one is excluded | 4 products, EltaMD UV Clear SPF 46 not among them | PASS |
+| T6 | DL query `'fragrance-free product'` | The three Neutrogena products whose INCI lists fragrance are excluded | 17 of 20 products, the three Neutrogena ones not among them | PASS |
+| T7 | Re-run every query on the test copy | Nothing changes except the retinoid-related results | 42 of 45 class queries unchanged; only the three retinoid-related ones changed; only one individual affected | PASS |
+| T8 | Second changed-fact case: remove SalicylicAcid from CeraVe Acne Control Gel | Only the class that names salicylic acid disappears; the ingredient-based classes that other ingredients still support stay | 1 class lost (fragrance-free product with an acne-active ingredient, 3 to 2); exfoliating, sebum-control and the rest unchanged | PASS |
+
+## Live demo script - the four things the examiner will ask for
+
+The checklist scores four checks in the live demo. Each one maps to a test below, and each can be shown in under a minute from a clean open of the file.
+
+| Examiner asks for | Do this | Expected | Test |
+|---|---|---|---|
+| Consistency | Reasoner > HermiT > Start reasoner | No dialog, reasoner active, nothing to explain | T1 |
+| An inferred result | Individuals tab > pick a product > read its Types section | The inferred classes are there, none of them written in the file | T4 or T2 |
+| A query | DL Query > type the query > tick Instances > Execute | The instance list in `queries/DL_Queries.md` | T2, T4, T5, T6 |
+| A changed fact | Delete one property assertion on a copy, restart HermiT, run the same query | Exactly the classes that depended on that fact disappear | T3 or T8 |
+
+If the examiner picks a product you have not prepared: delete one `containsIngredient` assertion on a copy of the file, restart HermiT, and compare the Types section of that same individual before and after. The classes that vanish are exactly the ones that depended on the deleted ingredient. T3 and T8 are two worked examples of that recipe.
+
+## T1 - Reasoner run, ontology consistency
+
+- **Input:** Open `SmartBeautySkincareAdvisor_v3_24030041.owl` in Protégé and start HermiT (Reasoner > HermiT > Start reasoner).
+- **Expected:** HermiT starts, the ontology is consistent, no error dialog appears, and no class is unsatisfiable.
+- **Actual:** HermiT 1.4.3.456 starts and reports no inconsistency. The status bar stays on "Reasoner active" and "Explain inconsistent ontology" stays greyed out, which means there is nothing to explain. Re-running HermiT on this exact file for this package gave the same result: consistent, 45 named classes, 68 named individuals, no unsatisfiable class.
+- **Result:** PASS
+
+## T2 - Category class derived from the hasCategory value
+
+- **Input:** DL Query `'cleanser'`, with Instances ticked in the Query for panel.
+- **Expected:** The three cleansers in the dataset, and only those three.
+- **Actual:** Instances (3): CeraVe Hydrating Facial Cleanser, Cetaphil Gentle Skin Cleanser, La Roche-Posay Toleriane Hydrating Gentle Cleanser.
+- **Result:** PASS
+
+## T3 - Remove Retinol from CeraVe Resurfacing Retinol Serum
+
+This is the test from the project sheet, on a separate copy so the original file is never touched.
+
+- **Input:** Remove Retinol from CeraVe Resurfacing Retinol Serum.
+- **Expected:** The inferred retinoid classifications disappear.
+- **Actual:** The three inferred classifications disappeared.
+- **Result:** PASS
+
+What that looked like step by step:
+
+1. DL Query `'retinoid product'` on the original file, Instances ticked: **3 instances** - CeraVe Resurfacing Retinol Serum, Neutrogena Rapid Wrinkle Repair Retinol Night Moisturizer, The Ordinary Retinol 0.5% in Squalane.
+2. File > Save As, saved as `SmartBeautySkincareAdvisor_v3_Test_24030041.owl`. The original file was never saved over; its MD5 is `b06e08ee6742d691cfa88a35699b7b2c` before and after.
+3. Individuals tab > `ceraVeResurfacingRetinolSerum` > in the property assertions, the one line `containsIngredient Retinol` was removed. Nothing else was touched.
+4. HermiT restarted on the test copy: still consistent, no error.
+5. The same query `'retinoid product'` executed again: **2 instances** - Neutrogena Rapid Wrinkle Repair Retinol Night Moisturizer, The Ordinary Retinol 0.5% in Squalane. The CeraVe serum is gone.
+6. The Types section of `ceraVeResurfacingRetinolSerum` lost exactly three classes: `retinoid product`, `photo-sensitive product` and `evening routine product`. Its other inferred classes are unchanged: barrier-repair product, fragrance-free product, fragrance-free product with a soothing ingredient, hydrating product, leave-on product, multi-concern product, sebum-control product, serum, skincare product.
+7. The two related queries moved the same way: `'photo-sensitive product'` 5 to 4, `'evening routine product'` 5 to 4, and in both cases the product that left the list is CeraVe Resurfacing Retinol Serum.
+
+Note on where the three classes are visible: in the Types section of the individual, `retinoid product` and `photo-sensitive product` appear as types, and `evening routine product` does not, because it is a **superclass** of `retinoid product` and Protégé only lists the direct types there. Its loss is still measurable through the query, which went from 5 instances to 4. Both facts were checked.
+
+Evidence: the eight screenshots from that session (T3_01_before_query.png to T3_08_after_evening_routine.png) are collected in `T3_RetinoidProduct_Test_Report.pdf`.
+
+## T4 - Ingredient-based inference when the brand states no skin type
+
+- **Input:** DL Query `'sebum-control product'` on the original file.
+- **Expected:** CeraVe Resurfacing Retinol Serum is classified as a sebum-control product because it contains niacinamide, even though its brand page states no skin type. This is the point of inferring from ingredients instead of from marketing text.
+- **Actual:** Instances (11): CeraVe Acne Control Gel, CeraVe Hydrating Mineral Sunscreen SPF 50, CeraVe PM Facial Moisturizing Lotion, CeraVe Resurfacing Retinol Serum, Cetaphil Gentle Skin Cleanser, Cetaphil Moisturizing Cream, EltaMD UV Clear Broad-Spectrum SPF 46, La Roche-Posay Toleriane Double Repair Face Moisturizer, La Roche-Posay Toleriane Hydrating Gentle Cleanser, Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant, The Ordinary Niacinamide 10% + Zinc 1%. The CeraVe serum is in the list.
+- **Result:** PASS
+
+## T5 - Data-property rule with a threshold
+
+- **Input:** DL Query `'sunscreen with SPF 50 or more'` on the original file.
+- **Expected:** The sunscreens whose SPFValue is 50 or more. EltaMD UV Clear has SPF 46, so it must be excluded even though it is a sunscreen.
+- **Actual:** Instances (4): CeraVe Hydrating Mineral Sunscreen SPF 50, EltaMD UV Sport Broad-Spectrum SPF 50+, La Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60, Neutrogena Ultra Sheer Dry-Touch Sunscreen SPF 70. EltaMD UV Clear Broad-Spectrum SPF 46 is not in the list.
+- **Result:** PASS
+
+## T6 - Negative control on the fragrance data property
+
+- **Input:** DL Query `'fragrance-free product'` on the original file.
+- **Expected:** Every product whose INCI list has no fragrance, and not the ones that do.
+- **Actual:** Instances (17 of 20 products). The three products whose INCI list includes fragrance are absent: Neutrogena Hydro Boost Water Gel, Neutrogena Rapid Wrinkle Repair Retinol Night Moisturizer, Neutrogena Ultra Sheer Dry-Touch Sunscreen SPF 70.
+- **Result:** PASS
+
+## T7 - The edit is local: nothing else moved
+
+- **Input:** Re-run every defined-class query on the test copy and compare with the original.
+- **Expected:** Only the retinoid-related results change. If an unrelated result changed, the edit would have damaged the ontology.
+- **Actual:** Of the 45 named classes, 42 returned exactly the same instances. The three that changed are `retinoid product` (3 to 2), `photo-sensitive product` (5 to 4) and `evening routine product` (5 to 4), and in all three the only product that left is CeraVe Resurfacing Retinol Serum. Of the 68 individuals, only that one product has a different set of inferred classes.
+- **Result:** PASS
+
+## T8 - Second changed-fact case, for a case the examiner picks
+
+This one is here so a changed-fact test can be shown on a product other than CeraVe Resurfacing Retinol Serum, and because it proves the opposite point as well: removing a fact does not have to collapse everything.
+
+- **Input:** On a copy of the file, delete the assertion `containsIngredient SalicylicAcid` from `ceraVeAcneControlGel` (CeraVe Acne Control Gel), restart HermiT, and re-run the queries.
+- **Expected:** Only the class that names salicylic acid by name loses the product. The classes driven by its other ingredients (glycolic acid, lactic acid, niacinamide) keep it.
+- **Actual:** One class changed: `fragrance-free product with an acne-active ingredient` went from 3 instances to 2, and the product that left is CeraVe Acne Control Gel. `exfoliating product` stayed at 2 (the gel still contains glycolic and lactic acid), `sebum-control product` stayed at 11 (it still contains niacinamide), and `photo-sensitive product` stayed at 5. HermiT stayed consistent.
+- **Result:** PASS
+
+What to say about it: the definition `FragranceFreeWithAcneActiveIngredient` names salicylic acid explicitly, so that is the only class that depended on the deleted line. The other classes are written as `containsIngredient some <ingredient class>`, so any member of that class keeps them alive. That difference between a named individual and an ingredient class is worth pointing out.
+
+## Files used
+
+- Original, never modified: `SmartBeautySkincareAdvisor_v3_24030041.owl` (MD5 `b06e08ee6742d691cfa88a35699b7b2c`)
+- Test copy with one assertion removed: `SmartBeautySkincareAdvisor_v3_Test_24030041.owl` (differs from the original by exactly one line)

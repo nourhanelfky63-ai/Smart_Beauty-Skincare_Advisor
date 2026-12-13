@@ -1,0 +1,8 @@
+brand_id,brand_name,products_in_ontology
+CeraVe,CeraVe,6
+Cetaphil,Cetaphil,2
+EltaMD,EltaMD,2
+LaRochePosay,La Roche-Posay,3
+Neutrogena,Neutrogena,3
+PaulasChoice,Paula's Choice,1
+TheOrdinary,The Ordinary (DECIEM),3

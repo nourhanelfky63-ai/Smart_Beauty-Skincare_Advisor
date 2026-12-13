@@ -1,0 +1,7 @@
+concern_id,concern_name
+acneConcern,acne and blemishes
+drynessConcern,dryness and dehydration
+enlargedPoresConcern,enlarged pores and congestion
+signsOfAgingConcern,fine lines and signs of aging
+sunDamageConcern,sun damage
+unevenToneConcern,uneven skin tone and discoloration

@@ -1,0 +1,202 @@
+# DL Queries - Smart Beauty & Skincare Advisor (v3)
+
+Ontology: `SmartBeautySkincareAdvisor_v3_24030041.owl` (version 3.0, `http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#`)  
+Reasoner: **HermiT 1.4.3.456**  
+Queries: 23. Every result in this file was produced by running HermiT on the delivered `.owl` file; the instance lists below are what the reasoner returned.
+
+## How to run a query in Protégé
+
+1. Open the `.owl` file in Protégé 5.6.x (File > Open, or double-click the file).
+2. Reasoner menu > HermiT > **Start reasoner** (Ctrl+R). Wait for "Reasoner active" in the status bar.
+3. Open the **DL Query** tab. Type the query exactly as written below.
+4. In the **Query for** panel tick **Instances**. (Tick Subclasses too if you also want the class hierarchy of the result; leave it unticked if you only want the products.)
+5. Press **Execute**.
+
+Two things about how this ontology is written:
+
+- The query text uses the **rdfs:label** of the class in single quotes, e.g. `'retinoid product'`, because the Protégé renderer shows labels. The IRI local name of that class is `RetinoidProduct`; both spellings select the same class.
+- Labels are all lower case, so the query is case-sensitive: `'retinoid product'` works, `'Retinoid Product'` does not.
+
+## Summary
+
+| # | DL query | Class selected | Instances |
+|---|---|---|---|
+| Q01 | `'cleanser'` | Cleanser | 3 |
+| Q02 | `'moisturizer'` | Moisturizer | 6 |
+| Q03 | `'serum'` | Serum | 4 |
+| Q04 | `'sunscreen'` | Sunscreen | 5 |
+| Q05 | `'treatment'` | Treatment | 2 |
+| Q06 | `'retinoid product'` | RetinoidProduct | 3 |
+| Q07 | `'exfoliating product'` | ExfoliatingAcidProduct | 2 |
+| Q08 | `'hydrating product'` | HumectantContainingProduct | 15 |
+| Q09 | `'antioxidant product'` | AntioxidantContainingProduct | 10 |
+| Q10 | `'barrier-repair product'` | BarrierLipidContainingProduct | 11 |
+| Q11 | `'sebum-control product'` | SebumRegulatingProduct | 11 |
+| Q12 | `'irritant-containing product'` | IrritantContainingProduct | 4 |
+| Q13 | `'fragrance-free product'` | FragranceFreeProduct | 17 |
+| Q14 | `'photo-sensitive product'` | LeaveOnWithRetinoidOrAcid | 5 |
+| Q15 | `'evening routine product'` | ContainsRetinoidOrAcid | 5 |
+| Q16 | `'fragrance-free product with a soothing ingredient'` | FragranceFreeWithSoothingIngredient | 12 |
+| Q17 | `'fragrance-free product with an acne-active ingredient'` | FragranceFreeWithAcneActiveIngredient | 3 |
+| Q18 | `'multi-concern product'` | MultiConcernProduct | 8 |
+| Q19 | `'broad-suitability product'` | StatedForThreeOrMoreSkinTypes | 8 |
+| Q20 | `'combination-skin friendly product'` | StatedForOilyAndDrySkin | 4 |
+| Q21 | `'mineral sunscreen'` | MineralSunscreen | 3 |
+| Q22 | `'hybrid sunscreen'` | HybridSunscreen | 2 |
+| Q23 | `'sunscreen with SPF 50 or more'` | SunscreenWithSPF50Plus | 4 |
+
+`Q06` was also run by hand in Protégé 5.6.9 during test case T3 and returned the same three products, so the Protégé session and this list agree.
+
+## Category queries (product class derived from the hasCategory value)
+
+### Q01 - 'cleanser'
+
+- **Class:** `Cleanser` (label: cleanser)
+- **Asks:** Every product whose category is cleanser.
+- **Instances (3):** CeraVe Hydrating Facial Cleanser, Cetaphil Gentle Skin Cleanser, La Roche-Posay Toleriane Hydrating Gentle Cleanser
+
+### Q02 - 'moisturizer'
+
+- **Class:** `Moisturizer` (label: moisturizer)
+- **Asks:** Every moisturizer.
+- **Instances (6):** CeraVe Moisturizing Cream, CeraVe PM Facial Moisturizing Lotion, Cetaphil Moisturizing Cream, La Roche-Posay Toleriane Double Repair Face Moisturizer, Neutrogena Hydro Boost Water Gel, Neutrogena Rapid Wrinkle Repair Retinol Night Moisturizer
+
+### Q03 - 'serum'
+
+- **Class:** `Serum` (label: serum)
+- **Asks:** Every serum.
+- **Instances (4):** CeraVe Resurfacing Retinol Serum, The Ordinary Hyaluronic Acid 2% + B5, The Ordinary Niacinamide 10% + Zinc 1%, The Ordinary Retinol 0.5% in Squalane
+
+### Q04 - 'sunscreen'
+
+- **Class:** `Sunscreen` (label: sunscreen)
+- **Asks:** Every sunscreen.
+- **Instances (5):** CeraVe Hydrating Mineral Sunscreen SPF 50, EltaMD UV Clear Broad-Spectrum SPF 46, EltaMD UV Sport Broad-Spectrum SPF 50+, La Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60, Neutrogena Ultra Sheer Dry-Touch Sunscreen SPF 70
+
+### Q05 - 'treatment'
+
+- **Class:** `Treatment` (label: treatment)
+- **Asks:** Every treatment product.
+- **Instances (2):** CeraVe Acne Control Gel, Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant
+
+## Ingredient queries (a defined class inferred from containsIngredient)
+
+### Q06 - 'retinoid product'
+
+- **Class:** `RetinoidProduct` (label: retinoid product)
+- **Asks:** Every product that contains at least one ingredient of class retinoid. Nothing asserts this class on any product: HermiT derives it.
+- **Instances (3):** CeraVe Resurfacing Retinol Serum, Neutrogena Rapid Wrinkle Repair Retinol Night Moisturizer, The Ordinary Retinol 0.5% in Squalane
+
+### Q07 - 'exfoliating product'
+
+- **Class:** `ExfoliatingAcidProduct` (label: exfoliating product)
+- **Asks:** Every product that contains at least one exfoliating acid (AHA or BHA).
+- **Instances (2):** CeraVe Acne Control Gel, Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant
+
+### Q08 - 'hydrating product'
+
+- **Class:** `HumectantContainingProduct` (label: hydrating product)
+- **Asks:** Every product that contains at least one humectant.
+- **Instances (15):** CeraVe Acne Control Gel, CeraVe Hydrating Facial Cleanser, CeraVe Hydrating Mineral Sunscreen SPF 50, CeraVe Moisturizing Cream, CeraVe PM Facial Moisturizing Lotion, CeraVe Resurfacing Retinol Serum, Cetaphil Gentle Skin Cleanser, Cetaphil Moisturizing Cream, EltaMD UV Clear Broad-Spectrum SPF 46, La Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60, La Roche-Posay Toleriane Double Repair Face Moisturizer, La Roche-Posay Toleriane Hydrating Gentle Cleanser, Neutrogena Hydro Boost Water Gel, Neutrogena Rapid Wrinkle Repair Retinol Night Moisturizer, The Ordinary Hyaluronic Acid 2% + B5
+
+### Q09 - 'antioxidant product'
+
+- **Class:** `AntioxidantContainingProduct` (label: antioxidant product)
+- **Asks:** Every product that contains at least one antioxidant.
+- **Instances (10):** CeraVe Hydrating Facial Cleanser, CeraVe Hydrating Mineral Sunscreen SPF 50, CeraVe Moisturizing Cream, Cetaphil Moisturizing Cream, EltaMD UV Clear Broad-Spectrum SPF 46, EltaMD UV Sport Broad-Spectrum SPF 50+, La Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60, La Roche-Posay Toleriane Hydrating Gentle Cleanser, Neutrogena Ultra Sheer Dry-Touch Sunscreen SPF 70, Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant
+
+### Q10 - 'barrier-repair product'
+
+- **Class:** `BarrierLipidContainingProduct` (label: barrier-repair product)
+- **Asks:** Every product that contains at least one barrier lipid (ceramide, cholesterol, panthenol).
+- **Instances (11):** CeraVe Acne Control Gel, CeraVe Hydrating Facial Cleanser, CeraVe Hydrating Mineral Sunscreen SPF 50, CeraVe Moisturizing Cream, CeraVe PM Facial Moisturizing Lotion, CeraVe Resurfacing Retinol Serum, Cetaphil Gentle Skin Cleanser, Cetaphil Moisturizing Cream, La Roche-Posay Toleriane Double Repair Face Moisturizer, La Roche-Posay Toleriane Hydrating Gentle Cleanser, The Ordinary Hyaluronic Acid 2% + B5
+
+### Q11 - 'sebum-control product'
+
+- **Class:** `SebumRegulatingProduct` (label: sebum-control product)
+- **Asks:** Every product that contains at least one sebum-regulating agent.
+- **Instances (11):** CeraVe Acne Control Gel, CeraVe Hydrating Mineral Sunscreen SPF 50, CeraVe PM Facial Moisturizing Lotion, CeraVe Resurfacing Retinol Serum, Cetaphil Gentle Skin Cleanser, Cetaphil Moisturizing Cream, EltaMD UV Clear Broad-Spectrum SPF 46, La Roche-Posay Toleriane Double Repair Face Moisturizer, La Roche-Posay Toleriane Hydrating Gentle Cleanser, Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant, The Ordinary Niacinamide 10% + Zinc 1%
+
+### Q12 - 'irritant-containing product'
+
+- **Class:** `IrritantContainingProduct` (label: irritant-containing product)
+- **Asks:** Every product whose INCI list contains a fragrance or a drying alcohol.
+- **Instances (4):** La Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60, Neutrogena Hydro Boost Water Gel, Neutrogena Rapid Wrinkle Repair Retinol Night Moisturizer, Neutrogena Ultra Sheer Dry-Touch Sunscreen SPF 70
+
+## Data-property query (driven by a literal value)
+
+### Q13 - 'fragrance-free product'
+
+- **Class:** `FragranceFreeProduct` (label: fragrance-free product)
+- **Asks:** Every product whose fragranceFree data property is true.
+- **Instances (17):** CeraVe Acne Control Gel, CeraVe Hydrating Facial Cleanser, CeraVe Hydrating Mineral Sunscreen SPF 50, CeraVe Moisturizing Cream, CeraVe PM Facial Moisturizing Lotion, CeraVe Resurfacing Retinol Serum, Cetaphil Gentle Skin Cleanser, Cetaphil Moisturizing Cream, EltaMD UV Clear Broad-Spectrum SPF 46, EltaMD UV Sport Broad-Spectrum SPF 50+, La Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60, La Roche-Posay Toleriane Double Repair Face Moisturizer, La Roche-Posay Toleriane Hydrating Gentle Cleanser, Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant, The Ordinary Hyaluronic Acid 2% + B5, The Ordinary Niacinamide 10% + Zinc 1%, The Ordinary Retinol 0.5% in Squalane
+
+## Combined-rule queries (two or more conditions in one definition)
+
+### Q14 - 'photo-sensitive product'
+
+- **Class:** `LeaveOnWithRetinoidOrAcid` (label: photo-sensitive product)
+- **Asks:** Every leave-on product that is a retinoid product or an exfoliating product.
+- **Instances (5):** CeraVe Acne Control Gel, CeraVe Resurfacing Retinol Serum, Neutrogena Rapid Wrinkle Repair Retinol Night Moisturizer, Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant, The Ordinary Retinol 0.5% in Squalane
+
+### Q15 - 'evening routine product'
+
+- **Class:** `ContainsRetinoidOrAcid` (label: evening routine product)
+- **Asks:** Every product that contains a retinoid or an exfoliating acid, cleansers included.
+- **Instances (5):** CeraVe Acne Control Gel, CeraVe Resurfacing Retinol Serum, Neutrogena Rapid Wrinkle Repair Retinol Night Moisturizer, Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant, The Ordinary Retinol 0.5% in Squalane
+
+### Q16 - 'fragrance-free product with a soothing ingredient'
+
+- **Class:** `FragranceFreeWithSoothingIngredient` (label: fragrance-free product with a soothing ingredient)
+- **Asks:** Fragrance-free products that also contain a soothing agent.
+- **Instances (12):** CeraVe Acne Control Gel, CeraVe Hydrating Mineral Sunscreen SPF 50, CeraVe PM Facial Moisturizing Lotion, CeraVe Resurfacing Retinol Serum, Cetaphil Gentle Skin Cleanser, Cetaphil Moisturizing Cream, EltaMD UV Clear Broad-Spectrum SPF 46, La Roche-Posay Toleriane Double Repair Face Moisturizer, La Roche-Posay Toleriane Hydrating Gentle Cleanser, Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant, The Ordinary Hyaluronic Acid 2% + B5, The Ordinary Niacinamide 10% + Zinc 1%
+
+### Q17 - 'fragrance-free product with an acne-active ingredient'
+
+- **Class:** `FragranceFreeWithAcneActiveIngredient` (label: fragrance-free product with an acne-active ingredient)
+- **Asks:** Fragrance-free sebum-control products that contain salicylic acid or zinc PCA.
+- **Instances (3):** CeraVe Acne Control Gel, Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant, The Ordinary Niacinamide 10% + Zinc 1%
+
+### Q18 - 'multi-concern product'
+
+- **Class:** `MultiConcernProduct` (label: multi-concern product)
+- **Asks:** Every product that targets at least two skin concerns.
+- **Instances (8):** CeraVe Acne Control Gel, CeraVe Hydrating Mineral Sunscreen SPF 50, CeraVe Resurfacing Retinol Serum, EltaMD UV Clear Broad-Spectrum SPF 46, Neutrogena Rapid Wrinkle Repair Retinol Night Moisturizer, Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant, The Ordinary Niacinamide 10% + Zinc 1%, The Ordinary Retinol 0.5% in Squalane
+
+### Q19 - 'broad-suitability product'
+
+- **Class:** `StatedForThreeOrMoreSkinTypes` (label: broad-suitability product)
+- **Asks:** Every product the brand states for three or more skin types.
+- **Instances (8):** CeraVe Hydrating Mineral Sunscreen SPF 50, CeraVe PM Facial Moisturizing Lotion, Cetaphil Gentle Skin Cleanser, La Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60, La Roche-Posay Toleriane Double Repair Face Moisturizer, La Roche-Posay Toleriane Hydrating Gentle Cleanser, Neutrogena Hydro Boost Water Gel, Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant
+
+### Q20 - 'combination-skin friendly product'
+
+- **Class:** `StatedForOilyAndDrySkin` (label: combination-skin friendly product)
+- **Asks:** Every product stated for oily skin and for dry skin at the same time.
+- **Instances (4):** CeraVe Hydrating Mineral Sunscreen SPF 50, CeraVe PM Facial Moisturizing Lotion, La Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60, La Roche-Posay Toleriane Double Repair Face Moisturizer
+
+### Q21 - 'mineral sunscreen'
+
+- **Class:** `MineralSunscreen` (label: mineral sunscreen)
+- **Asks:** Every sunscreen that contains a mineral UV filter.
+- **Instances (3):** CeraVe Hydrating Mineral Sunscreen SPF 50, EltaMD UV Clear Broad-Spectrum SPF 46, EltaMD UV Sport Broad-Spectrum SPF 50+
+
+### Q22 - 'hybrid sunscreen'
+
+- **Class:** `HybridSunscreen` (label: hybrid sunscreen)
+- **Asks:** Every sunscreen that contains a mineral UV filter and a chemical UV filter.
+- **Instances (2):** EltaMD UV Clear Broad-Spectrum SPF 46, EltaMD UV Sport Broad-Spectrum SPF 50+
+
+### Q23 - 'sunscreen with SPF 50 or more'
+
+- **Class:** `SunscreenWithSPF50Plus` (label: sunscreen with SPF 50 or more)
+- **Asks:** Every sunscreen whose SPFValue is 50 or more. This is the one query driven by a data property inside a restriction.
+- **Instances (4):** CeraVe Hydrating Mineral Sunscreen SPF 50, EltaMD UV Sport Broad-Spectrum SPF 50+, La Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60, Neutrogena Ultra Sheer Dry-Touch Sunscreen SPF 70
+
+## Notes on what the results show
+
+- Only 23 of the 45 classes are defined classes (they have an equivalent definition). The other 22 are primitive: they exist to organise the individuals and to be used inside the definitions.
+- The five category classes (Cleanser, Moisturizer, Serum, Sunscreen, Treatment) are defined from the `hasCategory` value, so a product's category is a one-line inference rather than a hand-written class assertion.
+- `Q14` and `Q15` look similar but are not: `photo-sensitive product` needs a **leave-on** product, so a retinoid or acid **cleanser** would fall in `evening routine product` but not in `photo-sensitive product`. No cleanser in this dataset contains a retinoid or an acid, so the two lists happen to match on this data.
+- `Q23` is the only query whose restriction reads a data property (`SPFValue`). A sunscreen with SPF 46 is not in it, which is the point: the threshold is 50.
+- Instances are listed by their `rdfs:label`, not by IRI local name.

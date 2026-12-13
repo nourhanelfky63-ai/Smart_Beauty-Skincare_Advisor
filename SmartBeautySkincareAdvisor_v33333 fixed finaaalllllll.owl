@@ -1,0 +1,1717 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF xmlns="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#">
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab59">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <owl:intersectionOf rdf:nodeID="nafeea93c250846028da2da4b1603379ab61" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab71">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#FragranceFreeProduct" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab72" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#theOrdinaryRetinol05Squalane">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Serum" />
+    <rdfs:label xml:lang="en">The Ordinary Retinol 0.5% in Squalane</rdfs:label>
+    <manufacturedBy rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#TheOrdinary" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Retinol" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Squalane" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#drySkin" />
+    <targetsConcern rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#signsOfAgingConcern" />
+    <targetsConcern rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#drynessConcern" />
+    <targetsConcern rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#unevenToneConcern" />
+    <productName>The Ordinary Retinol 0.5% in Squalane</productName>
+    <productDescription>Anhydrous serum with 0.5% retinol in squalane; DECIEM states it suits dry skin and targets signs of aging, dryness and uneven tone.</productDescription>
+    <price rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">9.30</price>
+    <fragranceFree rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</fragranceFree>
+    <sourceURL rdf:resource="https://theordinary.com/en-us/retinol-05-in-squalane-serum-100440.html" />
+    <sourceCheckedOn>2026-12-12</sourceCheckedOn>
+    <hasCategory rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categorySerum" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#LeaveOnProduct" />
+    <priceCurrency>USD</priceCurrency>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#hasCategory">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty" />
+    <rdfs:domain rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:range rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ProductCategory" />
+    <rdfs:label xml:lang="en">has product category</rdfs:label>
+    <rdfs:comment xml:lang="en">Inferred from the asserted product class; the class can also be derived back from it.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Tocopherol">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Antioxidant" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">tocopherol (vitamin E)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#neutrogenaHydroBoostWaterGel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Moisturizer" />
+    <rdfs:label xml:lang="en">Neutrogena Hydro Boost Water Gel</rdfs:label>
+    <manufacturedBy rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Neutrogena" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Glycerin" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#HyaluronicAcid" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Dimethicone" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Fragrance" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#normalSkin" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#oilySkin" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#combinationSkin" />
+    <targetsConcern rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#drynessConcern" />
+    <productName>Neutrogena Hydro Boost Water Gel</productName>
+    <productDescription>Oil-free water gel with glycerin and sodium hyaluronate; Neutrogena states normal to oily and combination skin. The INCI list includes fragrance.</productDescription>
+    <fragranceFree rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</fragranceFree>
+    <sourceURL rdf:resource="https://www.neutrogena.com/products/skincare/neutrogena-hydro-boost-water-gel-with-hyaluronic-acid/6811047" />
+    <sourceCheckedOn>2026-12-12</sourceCheckedOn>
+    <hasCategory rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categoryMoisturizer" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#LeaveOnProduct" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab83">
+    <rdf:first rdf:nodeID="nafeea93c250846028da2da4b1603379ab81" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Octisalate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ChemicalUVFilter" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">octisalate</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab18">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#unevenToneConcern" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab19" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#eltaMdUvClear46">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Sunscreen" />
+    <rdfs:label xml:lang="en">EltaMD UV Clear Broad-Spectrum SPF 46</rdfs:label>
+    <manufacturedBy rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#EltaMD" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ZincOxide" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Octinoxate" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Niacinamide" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#HyaluronicAcid" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Tocopherol" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#sensitiveSkin" />
+    <targetsConcern rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#acneConcern" />
+    <targetsConcern rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#unevenToneConcern" />
+    <productName>EltaMD UV Clear Broad-Spectrum SPF 46</productName>
+    <productDescription>Hybrid sunscreen with zinc oxide 9% and octinoxate 7.5%, plus niacinamide and sodium hyaluronate; EltaMD states it is for sensitive, rosacea and acne-prone skin.</productDescription>
+    <price rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">46.00</price>
+    <SPFValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">46</SPFValue>
+    <fragranceFree rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</fragranceFree>
+    <sourceURL rdf:resource="https://eltamd.com/products/uv-clear-broad-spectrum-spf-46" />
+    <sourceCheckedOn>2026-12-12</sourceCheckedOn>
+    <hasCategory rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categorySunscreen" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#LeaveOnProduct" />
+    <priceCurrency>USD</priceCurrency>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#signsOfAgingConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkinConcern" />
+    <rdfs:label xml:lang="en">fine lines and signs of aging</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab35">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction" />
+    <owl:onProperty rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#containsIngredient" />
+    <owl:someValuesFrom rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SoothingAgent" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab17">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#signsOfAgingConcern" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab18" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab53">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab54" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab144">
+    <rdf:first rdf:nodeID="nafeea93c250846028da2da4b1603379ab142" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab97">
+    <rdf:first rdf:nodeID="nafeea93c250846028da2da4b1603379ab95" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SebumRegulatingProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:subClassOf rdf:nodeID="nafeea93c250846028da2da4b1603379ab122" />
+    <rdfs:label xml:lang="en">sebum-control product</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="nafeea93c250846028da2da4b1603379ab59" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab42">
+    <rdf:first rdf:nodeID="nafeea93c250846028da2da4b1603379ab40" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#unevenToneConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkinConcern" />
+    <rdfs:label xml:lang="en">uneven skin tone and discoloration</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab118">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ExfoliatingAcidProduct" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab88">
+    <rdf:first rdf:nodeID="nafeea93c250846028da2da4b1603379ab85" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab89" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#MultiConcernProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:label xml:lang="en">multi-concern product</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="nafeea93c250846028da2da4b1603379ab90" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab143">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab144" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ceraVeHydratingMineralSunscreen50">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Sunscreen" />
+    <rdfs:label xml:lang="en">CeraVe Hydrating Mineral Sunscreen SPF 50</rdfs:label>
+    <manufacturedBy rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#CeraVe" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ZincOxide" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#TitaniumDioxide" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Niacinamide" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#CeramideNP" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#HyaluronicAcid" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Cholesterol" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Panthenol" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Tocopherol" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#oilySkin" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#drySkin" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#combinationSkin" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#normalSkin" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#sensitiveSkin" />
+    <targetsConcern rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#sunDamageConcern" />
+    <targetsConcern rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#drynessConcern" />
+    <productName>CeraVe Hydrating Mineral Sunscreen SPF 50</productName>
+    <productDescription>Mineral sunscreen with titanium dioxide 9% and zinc oxide 7%, plus ceramides, niacinamide and panthenol; CeraVe lists all skin types including sensitive.</productDescription>
+    <price rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">15.99</price>
+    <SPFValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50</SPFValue>
+    <fragranceFree rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</fragranceFree>
+    <sourceURL rdf:resource="https://www.cerave.com/sunscreen/face/hydrating-mineral-sunscreen-face-lotion-spf-50/" />
+    <sourceCheckedOn>2026-12-12</sourceCheckedOn>
+    <hasCategory rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categorySunscreen" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#LeaveOnProduct" />
+    <priceCurrency>USD</priceCurrency>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Cholesterol">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#BarrierLipid" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">cholesterol</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab121">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction" />
+    <owl:onProperty rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#inferredSkinTypeAssociation" />
+    <owl:hasValue rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#sensitiveSkin" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab125">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <owl:intersectionOf rdf:nodeID="nafeea93c250846028da2da4b1603379ab127" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ceraVeMoisturizingCream">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Moisturizer" />
+    <rdfs:label xml:lang="en">CeraVe Moisturizing Cream</rdfs:label>
+    <manufacturedBy rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#CeraVe" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Glycerin" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#HyaluronicAcid" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#CeramideNP" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Cholesterol" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Petrolatum" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Dimethicone" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Tocopherol" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#normalSkin" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#drySkin" />
+    <targetsConcern rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#drynessConcern" />
+    <productName>CeraVe Moisturizing Cream</productName>
+    <productDescription>Fragrance-free cream with three ceramides, hyaluronic acid, petrolatum and dimethicone; CeraVe states it is for normal to dry skin.</productDescription>
+    <price rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">14.99</price>
+    <fragranceFree rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</fragranceFree>
+    <sourceURL rdf:resource="https://www.cerave.com/skincare/moisturizers/moisturizing-cream" />
+    <sourceCheckedOn>2026-12-12</sourceCheckedOn>
+    <hasCategory rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categoryMoisturizer" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#LeaveOnProduct" />
+    <priceCurrency>USD</priceCurrency>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#AntioxidantContainingProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:label xml:lang="en">antioxidant product</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="nafeea93c250846028da2da4b1603379ab47" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab84">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <owl:intersectionOf rdf:nodeID="nafeea93c250846028da2da4b1603379ab87" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab58">
+    <rdf:first rdf:nodeID="nafeea93c250846028da2da4b1603379ab56" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#productName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty" />
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty" />
+    <rdfs:domain rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+    <rdfs:label xml:lang="en">productName</rdfs:label>
+    <rdfs:comment xml:lang="en">Commercial product name.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#HumectantContainingProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:label xml:lang="en">hydrating product</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="nafeea93c250846028da2da4b1603379ab39" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categoryCleanser">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ProductCategory" />
+    <rdfs:label xml:lang="en">cleanser</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Moisturizer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:label xml:lang="en">moisturizer</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="nafeea93c250846028da2da4b1603379ab129" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#paulasChoice2BhaLiquidExfoliant">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Treatment" />
+    <rdfs:label xml:lang="en">Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant</rdfs:label>
+    <manufacturedBy rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#PaulasChoice" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SalicylicAcid" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#GreenTeaExtract" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#normalSkin" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#oilySkin" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#combinationSkin" />
+    <targetsConcern rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#acneConcern" />
+    <targetsConcern rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#enlargedPoresConcern" />
+    <productName>Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant</productName>
+    <productDescription>Leave-on 2% salicylic acid exfoliant with green tea; Paula's Choice states it targets stubborn acne and is ideal for normal to oily or combination skin.</productDescription>
+    <price rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">37.00</price>
+    <fragranceFree rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</fragranceFree>
+    <sourceURL rdf:resource="https://www.paulaschoice.com/skin-perfecting-2pct-bha-liquid-exfoliant/201-2010.html" />
+    <sourceCheckedOn>2026-12-12</sourceCheckedOn>
+    <hasCategory rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categoryTreatment" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#LeaveOnProduct" />
+    <priceCurrency>USD</priceCurrency>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ProductCategory">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:label xml:lang="en">product category</rdfs:label>
+    <rdfs:comment xml:lang="en">Routine role of a product. Category values are inferred from the asserted product class, and the class can also be derived from the category (see section 6).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#theOrdinaryHyaluronicAcid2B5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Serum" />
+    <rdfs:label xml:lang="en">The Ordinary Hyaluronic Acid 2% + B5</rdfs:label>
+    <manufacturedBy rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#TheOrdinary" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#HyaluronicAcid" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Panthenol" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Glycerin" />
+    <targetsConcern rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#drynessConcern" />
+    <productName>The Ordinary Hyaluronic Acid 2% + B5</productName>
+    <productDescription>Water-based serum with sodium hyaluronate, panthenol and glycerin; DECIEM lists it as suited for all skin types.</productDescription>
+    <price rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8.90</price>
+    <fragranceFree rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</fragranceFree>
+    <sourceURL rdf:resource="https://theordinary.com/en-us/hyaluronic-acid-2-b5-serum-original-formulation-100425.html" />
+    <sourceCheckedOn>2026-12-12</sourceCheckedOn>
+    <hasCategory rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categorySerum" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#LeaveOnProduct" />
+    <priceCurrency>USD</priceCurrency>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab135">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab136" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#neutrogenaUltraSheerDryTouch70">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Sunscreen" />
+    <rdfs:label xml:lang="en">Neutrogena Ultra Sheer Dry-Touch Sunscreen SPF 70</rdfs:label>
+    <manufacturedBy rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Neutrogena" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Avobenzone" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Homosalate" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Octisalate" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Octocrylene" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Fragrance" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Dimethicone" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Tocopherol" />
+    <targetsConcern rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#sunDamageConcern" />
+    <productName>Neutrogena Ultra Sheer Dry-Touch Sunscreen SPF 70</productName>
+    <productDescription>Chemical sunscreen SPF 70 with avobenzone, homosalate, octisalate and octocrylene. The INCI list includes fragrance; the page states no skin type.</productDescription>
+    <SPFValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">70</SPFValue>
+    <fragranceFree rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</fragranceFree>
+    <sourceURL rdf:resource="https://www.neutrogena.com/products/sun/neutrogena-ultra-sheer-dry-touch-sunscreen-lotion-broad-spectrum-spf-70/681281" />
+    <sourceCheckedOn>2026-12-12</sourceCheckedOn>
+    <hasCategory rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categorySunscreen" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#LeaveOnProduct" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#sunDamageConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkinConcern" />
+    <rdfs:label xml:lang="en">sun damage</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#BarrierLipidContainingProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:label xml:lang="en">barrier-repair product</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="nafeea93c250846028da2da4b1603379ab43" />
+    <rdfs:subClassOf rdf:nodeID="ruleBarrierDrySkin" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab114">
+    <rdf:first rdf:nodeID="nafeea93c250846028da2da4b1603379ab109" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#LaRochePosay">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Brand" />
+    <rdfs:label xml:lang="en">La Roche-Posay</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab40">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction" />
+    <owl:onProperty rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#containsIngredient" />
+    <owl:someValuesFrom rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Humectant" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab16">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#drynessConcern" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab17" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#RetinoidProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:label xml:lang="en">retinoid product</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="nafeea93c250846028da2da4b1603379ab55" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab115">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <owl:intersectionOf rdf:nodeID="nafeea93c250846028da2da4b1603379ab119" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab119">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#LeaveOnProduct" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab120" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab8">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#oilySkin" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab9" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#cetaphilMoisturizingCream">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Moisturizer" />
+    <rdfs:label xml:lang="en">Cetaphil Moisturizing Cream</rdfs:label>
+    <manufacturedBy rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Cetaphil" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Glycerin" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Petrolatum" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Dimethicone" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Panthenol" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Niacinamide" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Tocopherol" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#drySkin" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#sensitiveSkin" />
+    <targetsConcern rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#drynessConcern" />
+    <productName>Cetaphil Moisturizing Cream</productName>
+    <productDescription>Rich cream with glycerin, petrolatum, panthenol and niacinamide; Cetaphil states dry to very dry and sensitive skin, fragrance free.</productDescription>
+    <fragranceFree rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</fragranceFree>
+    <sourceURL rdf:resource="https://www.cetaphil.com/us/moisturizers/moisturizing-cream/302993917564.html" />
+    <sourceCheckedOn>2026-12-12</sourceCheckedOn>
+    <hasCategory rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categoryMoisturizer" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#LeaveOnProduct" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab92">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab93" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab128">
+    <rdf:first rdf:nodeID="nafeea93c250846028da2da4b1603379ab126" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab89">
+    <rdf:first rdf:nodeID="nafeea93c250846028da2da4b1603379ab86" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#fragranceFree">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty" />
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty" />
+    <rdfs:domain rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean" />
+    <rdfs:label xml:lang="en">fragranceFree</rdfs:label>
+    <rdfs:comment xml:lang="en">True when the full INCI list on the brand page contains no fragrance/parfum.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Ingredient">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:label xml:lang="en">ingredient</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ChemicalUVFilter">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#UVFilter" />
+    <rdfs:label xml:lang="en">chemical UV filter</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#inferredSkinTypeAssociation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty" />
+    <rdfs:domain rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:range rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkinType" />
+    <rdfs:label xml:lang="en">inferred skin-type association</rdfs:label>
+    <rdfs:comment xml:lang="en">Never asserted on an individual: every value is derived by the rules in section 6.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab95">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction" />
+    <owl:onProperty rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#suitableForSkinType" />
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkinType" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab31">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction" />
+    <owl:onProperty rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#containsIngredient" />
+    <owl:someValuesFrom rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#IrritantIngredient" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab79">
+    <rdf:first rdf:nodeID="nafeea93c250846028da2da4b1603379ab74" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab142">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction" />
+    <owl:onProperty rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#hasCategory" />
+    <owl:hasValue rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categoryTreatment" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#HyaluronicAcid">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Humectant" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">hyaluronic acid (sodium hyaluronate)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categoryMoisturizer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ProductCategory" />
+    <rdfs:label xml:lang="en">moisturizer</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab90">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <owl:intersectionOf rdf:nodeID="nafeea93c250846028da2da4b1603379ab92" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#sourceURL">
+    <rdfs:label xml:lang="en">sourceURL</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty" />
+    <rdfs:comment xml:lang="en">Brand product page the facts were read from, as an IRI. Declared as an annotation property because the values are IRIs, not literals.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#TitaniumDioxide">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#MineralUVFilter" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">titanium dioxide</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#BarrierLipid">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">barrier lipid</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab36">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab37" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#normalSkin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkinType" />
+    <rdfs:label xml:lang="en">normal skin</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab56">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction" />
+    <owl:onProperty rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#containsIngredient" />
+    <owl:someValuesFrom rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Retinoid" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab29">
+    <rdf:first rdf:nodeID="nafeea93c250846028da2da4b1603379ab27" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab5">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Serum" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab6" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab63">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <owl:intersectionOf rdf:nodeID="nafeea93c250846028da2da4b1603379ab69" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ceraVeHydratingFacialCleanser">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Cleanser" />
+    <rdfs:label xml:lang="en">CeraVe Hydrating Facial Cleanser</rdfs:label>
+    <manufacturedBy rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#CeraVe" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Glycerin" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#HyaluronicAcid" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#CeramideNP" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Cholesterol" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Tocopherol" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#normalSkin" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#drySkin" />
+    <targetsConcern rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#drynessConcern" />
+    <productName>CeraVe Hydrating Facial Cleanser</productName>
+    <productDescription>Fragrance-free hydrating cleanser with ceramides, hyaluronic acid and cholesterol; CeraVe states it is suitable for normal to dry skin.</productDescription>
+    <price rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">15.99</price>
+    <fragranceFree rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</fragranceFree>
+    <sourceURL rdf:resource="https://www.cerave.com/skincare/cleansers/hydrating-facial-cleanser" />
+    <sourceCheckedOn>2026-12-12</sourceCheckedOn>
+    <hasCategory rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categoryCleanser" />
+    <priceCurrency>USD</priceCurrency>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#containsIngredient">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty" />
+    <rdfs:domain rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:range rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Ingredient" />
+    <rdfs:label xml:lang="en">contains ingredient</rdfs:label>
+    <rdfs:comment xml:lang="en">Tracked ingredient present in the brand's INCI list for the product.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#StatedForThreeOrMoreSkinTypes">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:label xml:lang="en">broad-suitability product</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="nafeea93c250846028da2da4b1603379ab94" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#sensitiveSkin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkinType" />
+    <rdfs:label xml:lang="en">sensitive skin</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#StatedForOilyAndDrySkin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:subClassOf rdf:nodeID="nafeea93c250846028da2da4b1603379ab124" />
+    <rdfs:label xml:lang="en">combination-skin friendly product</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="nafeea93c250846028da2da4b1603379ab98" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab131">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab132" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#theOrdinaryNiacinamide10Zinc1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Serum" />
+    <rdfs:label xml:lang="en">The Ordinary Niacinamide 10% + Zinc 1%</rdfs:label>
+    <manufacturedBy rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#TheOrdinary" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Niacinamide" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ZincPCA" />
+    <targetsConcern rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#enlargedPoresConcern" />
+    <targetsConcern rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#acneConcern" />
+    <productName>The Ordinary Niacinamide 10% + Zinc 1%</productName>
+    <productDescription>Water-based serum with 10% niacinamide and 1% zinc PCA; DECIEM states it addresses enlarged pores, excess sebum and blemish-prone skin. No skin type is stated on the page.</productDescription>
+    <price rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">6.00</price>
+    <fragranceFree rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</fragranceFree>
+    <sourceURL rdf:resource="https://theordinary.com/en-us/niacinamide-10-zinc-1-serum-100436.html" />
+    <sourceCheckedOn>2026-12-12</sourceCheckedOn>
+    <hasCategory rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categorySerum" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#LeaveOnProduct" />
+    <priceCurrency>USD</priceCurrency>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab137">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <owl:intersectionOf rdf:nodeID="nafeea93c250846028da2da4b1603379ab139" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SoothingAgent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">soothing agent</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab100">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction" />
+    <owl:onProperty rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#suitableForSkinType" />
+    <owl:hasValue rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#drySkin" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab110">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <owl:unionOf rdf:nodeID="nafeea93c250846028da2da4b1603379ab111" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkinType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:label xml:lang="en">skin type</rdfs:label>
+    <rdfs:comment xml:lang="en">Skin types are modelled as individuals of SkinType, not as subclasses.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#enlargedPoresConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkinConcern" />
+    <rdfs:label xml:lang="en">enlarged pores and congestion</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab50">
+    <rdf:first rdf:nodeID="nafeea93c250846028da2da4b1603379ab48" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Treatment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:label xml:lang="en">treatment</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="nafeea93c250846028da2da4b1603379ab141" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#productDescription">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty" />
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty" />
+    <rdfs:domain rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+    <rdfs:label xml:lang="en">productDescription</rdfs:label>
+    <rdfs:comment xml:lang="en">Short factual description taken from the brand page.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab96">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab97" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SalicylicAcid">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ExfoliatingAcid" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SebumRegulatingAgent" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">salicylic acid (BHA)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categoryTreatment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ProductCategory" />
+    <rdfs:label xml:lang="en">treatment</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab45">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab46" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#laRochePosayAntheliosMeltInMilk60">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Sunscreen" />
+    <rdfs:label xml:lang="en">La Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60</rdfs:label>
+    <manufacturedBy rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#LaRochePosay" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Avobenzone" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Homosalate" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Octisalate" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Octocrylene" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#AlcoholDenat" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Glycerin" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Dimethicone" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Tocopherol" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#oilySkin" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#drySkin" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#combinationSkin" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#normalSkin" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#sensitiveSkin" />
+    <targetsConcern rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#sunDamageConcern" />
+    <productName>La Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60</productName>
+    <productDescription>Chemical sunscreen SPF 60 with avobenzone, homosalate, octisalate and octocrylene; the INCI list includes alcohol denat. La Roche-Posay lists all skin types and states fragrance free.</productDescription>
+    <price rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">37.99</price>
+    <SPFValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">60</SPFValue>
+    <fragranceFree rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</fragranceFree>
+    <sourceURL rdf:resource="https://www.laroche-posay.us/our-products/sun/body-sunscreen/anthelios-melt-in-milk-sunscreen-spf-60-antheliosmeltinmilk.html" />
+    <sourceCheckedOn>2026-12-12</sourceCheckedOn>
+    <hasCategory rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categorySunscreen" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#LeaveOnProduct" />
+    <priceCurrency>USD</priceCurrency>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#oilySkin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkinType" />
+    <rdfs:label xml:lang="en">oily skin</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab23">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categorySunscreen" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab24" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab141">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <owl:intersectionOf rdf:nodeID="nafeea93c250846028da2da4b1603379ab143" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#sourceCheckedOn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty" />
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty" />
+    <rdfs:domain rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+    <rdfs:label xml:lang="en">sourceCheckedOn</rdfs:label>
+    <rdfs:comment xml:lang="en">Date the brand page was read, as an ISO 8601 date string (YYYY-MM-DD). xsd:date is not in the OWL 2 datatype map, so a string is used to keep the ontology inside OWL 2 DL.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab60">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction" />
+    <owl:onProperty rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#containsIngredient" />
+    <owl:someValuesFrom rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SebumRegulatingAgent" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#MineralSunscreen">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Sunscreen" />
+    <rdfs:label xml:lang="en">mineral sunscreen</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="nafeea93c250846028da2da4b1603379ab80" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab133">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <owl:intersectionOf rdf:nodeID="nafeea93c250846028da2da4b1603379ab135" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Glycerin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Humectant" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">glycerin</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#EltaMD">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Brand" />
+    <rdfs:label xml:lang="en">EltaMD</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#FragranceFreeWithSoothingIngredient">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:subClassOf rdf:nodeID="nafeea93c250846028da2da4b1603379ab121" />
+    <rdfs:label xml:lang="en">fragrance-free product with a soothing ingredient</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="nafeea93c250846028da2da4b1603379ab34" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab85">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction" />
+    <owl:onProperty rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#containsIngredient" />
+    <owl:someValuesFrom rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#MineralUVFilter" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#laRochePosayTolerianeHydratingCleanser">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Cleanser" />
+    <rdfs:label xml:lang="en">La Roche-Posay Toleriane Hydrating Gentle Cleanser</rdfs:label>
+    <manufacturedBy rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#LaRochePosay" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Glycerin" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#CeramideNP" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Niacinamide" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Panthenol" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Tocopherol" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#combinationSkin" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#drySkin" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#sensitiveSkin" />
+    <targetsConcern rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#drynessConcern" />
+    <productName>La Roche-Posay Toleriane Hydrating Gentle Cleanser</productName>
+    <productDescription>Gentle cleanser with ceramide NP, niacinamide, glycerin and panthenol; La Roche-Posay states combination or dry skin and explicitly does not recommend it for oily skin.</productDescription>
+    <price rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">19.99</price>
+    <fragranceFree rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</fragranceFree>
+    <sourceURL rdf:resource="https://www.laroche-posay.us/our-products/face/face-wash/toleriane-hydrating-gentle-facial-cleanser-tolerianehydratinggentlefacialcleanser.html" />
+    <sourceCheckedOn>2026-12-12</sourceCheckedOn>
+    <hasCategory rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categoryCleanser" />
+    <priceCurrency>USD</priceCurrency>
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#normalSkin" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab122">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction" />
+    <owl:onProperty rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#inferredSkinTypeAssociation" />
+    <owl:hasValue rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#oilySkin" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses" />
+    <owl:members rdf:nodeID="nafeea93c250846028da2da4b1603379ab2" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab139">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab140" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab98">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <owl:intersectionOf rdf:nodeID="nafeea93c250846028da2da4b1603379ab101" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab134">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction" />
+    <owl:onProperty rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#hasCategory" />
+    <owl:hasValue rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categorySunscreen" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#FragranceFreeProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:label xml:lang="en">fragrance-free product</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="nafeea93c250846028da2da4b1603379ab26" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab111">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Retinoid" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab112" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#combinationSkin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkinType" />
+    <rdfs:label xml:lang="en">combination skin</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#laRochePosayTolerianeDoubleRepair">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Moisturizer" />
+    <rdfs:label xml:lang="en">La Roche-Posay Toleriane Double Repair Face Moisturizer</rdfs:label>
+    <manufacturedBy rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#LaRochePosay" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Glycerin" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Squalane" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Dimethicone" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Niacinamide" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#CeramideNP" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#oilySkin" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#drySkin" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#combinationSkin" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#normalSkin" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#sensitiveSkin" />
+    <targetsConcern rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#drynessConcern" />
+    <productName>La Roche-Posay Toleriane Double Repair Face Moisturizer</productName>
+    <productDescription>Moisturizer with ceramide NP, niacinamide, glycerin and squalane; La Roche-Posay states all skin types including sensitive, fragrance free.</productDescription>
+    <price rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">24.99</price>
+    <fragranceFree rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</fragranceFree>
+    <sourceURL rdf:resource="https://www.laroche-posay.us/our-products/face/face-moisturizer/toleriane-double-repair-face-moisturizer-tolerianedoublerepair.html" />
+    <sourceCheckedOn>2026-12-12</sourceCheckedOn>
+    <hasCategory rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categoryMoisturizer" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#LeaveOnProduct" />
+    <priceCurrency>USD</priceCurrency>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab117">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#RetinoidProduct" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab118" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#cetaphilGentleSkinCleanser">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Cleanser" />
+    <rdfs:label xml:lang="en">Cetaphil Gentle Skin Cleanser</rdfs:label>
+    <manufacturedBy rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Cetaphil" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Glycerin" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Panthenol" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Niacinamide" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#drySkin" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#normalSkin" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#sensitiveSkin" />
+    <targetsConcern rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#drynessConcern" />
+    <productName>Cetaphil Gentle Skin Cleanser</productName>
+    <productDescription>Non-foaming cleanser with glycerin, panthenol and niacinamide; Cetaphil states it is ideal for dry to normal sensitive skin.</productDescription>
+    <fragranceFree rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</fragranceFree>
+    <sourceURL rdf:resource="https://www.cetaphil.com/us/products/product-categories/all-cleansers/cetaphil-gentle-skin-cleanser/302990110227.html" />
+    <sourceCheckedOn>2026-12-12</sourceCheckedOn>
+    <hasCategory rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categoryCleanser" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab26">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <owl:intersectionOf rdf:nodeID="nafeea93c250846028da2da4b1603379ab28" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab48">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction" />
+    <owl:onProperty rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#containsIngredient" />
+    <owl:someValuesFrom rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Antioxidant" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#LeaveOnProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:label xml:lang="en">leave-on product</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab57">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab58" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab87">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Sunscreen" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab88" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Occlusive">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">occlusive</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Sunscreen">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:label xml:lang="en">sunscreen</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="nafeea93c250846028da2da4b1603379ab133" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#FragranceIngredient">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#IrritantIngredient" />
+    <rdfs:label xml:lang="en">fragrance ingredient</rdfs:label>
+    <owl:disjointWith rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#DryingAlcohol" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Homosalate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ChemicalUVFilter" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">homosalate</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab52">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction" />
+    <owl:onProperty rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#containsIngredient" />
+    <owl:someValuesFrom rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ExfoliatingAcid" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab124">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction" />
+    <owl:onProperty rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#inferredSkinTypeAssociation" />
+    <owl:hasValue rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#combinationSkin" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#drynessConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkinConcern" />
+    <rdfs:label xml:lang="en">dryness and dehydration</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#GreenTeaExtract">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Antioxidant" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SoothingAgent" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">camellia oleifera (green tea) leaf extract</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab41">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab42" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Dimethicone">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Occlusive" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">dimethicone</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab138">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction" />
+    <owl:onProperty rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#hasCategory" />
+    <owl:hasValue rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categorySerum" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Retinol">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Retinoid" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">retinol</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab2">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Cleanser" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab3" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab120">
+    <rdf:first rdf:nodeID="nafeea93c250846028da2da4b1603379ab116" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab44">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction" />
+    <owl:onProperty rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#containsIngredient" />
+    <owl:someValuesFrom rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#BarrierLipid" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab116">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <owl:unionOf rdf:nodeID="nafeea93c250846028da2da4b1603379ab117" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Fragrance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#FragranceIngredient" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#IrritantIngredient" />
+    <rdfs:label xml:lang="en">fragrance (parfum)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab22">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categoryMoisturizer" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab23" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab86">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction" />
+    <owl:onProperty rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#containsIngredient" />
+    <owl:someValuesFrom rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ChemicalUVFilter" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Octinoxate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ChemicalUVFilter" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">octinoxate</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab46">
+    <rdf:first rdf:nodeID="nafeea93c250846028da2da4b1603379ab44" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab19">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#sunDamageConcern" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab24">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categorySerum" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab25" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab67">
+    <rdf:first rdf:nodeID="nafeea93c250846028da2da4b1603379ab65" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab68" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab109">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction" />
+    <owl:onProperty rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#containsIngredient" />
+    <owl:someValuesFrom rdf:nodeID="nafeea93c250846028da2da4b1603379ab110" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#suitableForSkinType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty" />
+    <rdfs:domain rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:range rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkinType" />
+    <rdfs:label xml:lang="en">suitable for skin type (stated by the brand)</rdfs:label>
+    <rdfs:comment xml:lang="en">Only values that the brand states on its own product page. Machine conclusions go to inferredSkinTypeAssociation.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#HybridSunscreen">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Sunscreen" />
+    <rdfs:label xml:lang="en">hybrid sunscreen</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="nafeea93c250846028da2da4b1603379ab84" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Ingredient" />
+    <rdfs:label xml:lang="en">active ingredient</rdfs:label>
+    <owl:disjointWith rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#IrritantIngredient" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Panthenol">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Humectant" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#BarrierLipid" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SoothingAgent" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">panthenol (vitamin B5)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab51">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <owl:intersectionOf rdf:nodeID="nafeea93c250846028da2da4b1603379ab53" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab91">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction" />
+    <owl:onProperty rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#targetsConcern" />
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkinConcern" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab94">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <owl:intersectionOf rdf:nodeID="nafeea93c250846028da2da4b1603379ab96" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ContainsRetinoidOrAcid">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:label xml:lang="en">evening routine product</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="nafeea93c250846028da2da4b1603379ab108" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab34">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <owl:intersectionOf rdf:nodeID="nafeea93c250846028da2da4b1603379ab36" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab77">
+    <rdf:first rdf:nodeID="nafeea93c250846028da2da4b1603379ab76" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab73">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <owl:intersectionOf rdf:nodeID="nafeea93c250846028da2da4b1603379ab78" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ExfoliatingAcid">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">exfoliating acid</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab39">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <owl:intersectionOf rdf:nodeID="nafeea93c250846028da2da4b1603379ab41" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Cleanser">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:label xml:lang="en">cleanser</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="nafeea93c250846028da2da4b1603379ab125" />
+    <owl:disjointWith rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#LeaveOnProduct" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Cetaphil">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Brand" />
+    <rdfs:label xml:lang="en">Cetaphil</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Petrolatum">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Occlusive" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">petrolatum</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab108">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <owl:intersectionOf rdf:nodeID="nafeea93c250846028da2da4b1603379ab113" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#FragranceFreeWithAcneActiveIngredient">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:label xml:lang="en">fragrance-free product with an acne-active ingredient</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="nafeea93c250846028da2da4b1603379ab63" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab75">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype" />
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer" />
+    <owl:withRestrictions rdf:nodeID="nafeea93c250846028da2da4b1603379ab77" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab37">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#FragranceFreeProduct" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab38" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab70">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SebumRegulatingProduct" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab71" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#targetsConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty" />
+    <rdfs:domain rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:range rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkinConcern" />
+    <rdfs:label xml:lang="en">targets skin concern</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categorySunscreen">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ProductCategory" />
+    <rdfs:label xml:lang="en">sunscreen</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab14">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#acneConcern" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab15" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab9">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#drySkin" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab10" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab15">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#enlargedPoresConcern" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab16" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab25">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categoryTreatment" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#price">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty" />
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty" />
+    <rdfs:domain rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal" />
+    <rdfs:label xml:lang="en">price</rdfs:label>
+    <rdfs:comment xml:lang="en">Price in USD as displayed on the brand page on sourceCheckedOn; omitted when the page shows no price.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Antioxidant">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">antioxidant</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab27">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction" />
+    <owl:onProperty rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#fragranceFree" />
+    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab113">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab114" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#CeramideNP">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#BarrierLipid" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">ceramide NP</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab72">
+    <rdf:first rdf:nodeID="nafeea93c250846028da2da4b1603379ab64" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#TheOrdinary">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Brand" />
+    <rdfs:label xml:lang="en">The Ordinary (DECIEM)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab74">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction" />
+    <owl:onProperty rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SPFValue" />
+    <owl:someValuesFrom rdf:nodeID="nafeea93c250846028da2da4b1603379ab75" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#PaulasChoice">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Brand" />
+    <rdfs:label xml:lang="en">Paula's Choice</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#LeaveOnWithRetinoidOrAcid">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:label xml:lang="en">photo-sensitive product</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="nafeea93c250846028da2da4b1603379ab115" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Niacinamide">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SebumRegulatingAgent" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SoothingAgent" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">niacinamide (vitamin B3)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Retinoid">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">retinoid</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab28">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab29" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab54">
+    <rdf:first rdf:nodeID="nafeea93c250846028da2da4b1603379ab52" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#drySkin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkinType" />
+    <rdfs:label xml:lang="en">dry skin</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab102">
+    <rdf:first rdf:nodeID="nafeea93c250846028da2da4b1603379ab99" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab103" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab21">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categoryCleanser" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab22" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab20">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent" />
+    <owl:members rdf:nodeID="nafeea93c250846028da2da4b1603379ab21" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#IrritantIngredient">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Ingredient" />
+    <rdfs:label xml:lang="en">irritant ingredient</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab93">
+    <rdf:first rdf:nodeID="nafeea93c250846028da2da4b1603379ab91" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab55">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <owl:intersectionOf rdf:nodeID="nafeea93c250846028da2da4b1603379ab57" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#DryingAlcohol">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#IrritantIngredient" />
+    <rdfs:label xml:lang="en">drying alcohol</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Squalane">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Occlusive" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">squalane</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#AlcoholDenat">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#DryingAlcohol" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#IrritantIngredient" />
+    <rdfs:label xml:lang="en">alcohol denat. (denatured alcohol)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab65">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction" />
+    <owl:onProperty rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#containsIngredient" />
+    <owl:hasValue rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SalicylicAcid" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ExfoliatingAcidProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:label xml:lang="en">exfoliating product</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="nafeea93c250846028da2da4b1603379ab51" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#acneConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkinConcern" />
+    <rdfs:label xml:lang="en">acne and blemishes</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Octocrylene">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ChemicalUVFilter" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">octocrylene</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab81">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction" />
+    <owl:onProperty rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#containsIngredient" />
+    <owl:someValuesFrom rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#MineralUVFilter" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab126">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction" />
+    <owl:onProperty rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#hasCategory" />
+    <owl:hasValue rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categoryCleanser" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent" />
+    <owl:members rdf:nodeID="nafeea93c250846028da2da4b1603379ab8" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab38">
+    <rdf:first rdf:nodeID="nafeea93c250846028da2da4b1603379ab35" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Humectant">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">humectant</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab61">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab62" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SunscreenWithSPF50Plus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Sunscreen" />
+    <rdfs:label xml:lang="en">sunscreen with SPF 50 or more</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="nafeea93c250846028da2da4b1603379ab73" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkinConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:label xml:lang="en">skin concern</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab69">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab70" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:label xml:lang="en">skincare product</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab129">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <owl:intersectionOf rdf:nodeID="nafeea93c250846028da2da4b1603379ab131" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Brand">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:label xml:lang="en">brand</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Avobenzone">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ChemicalUVFilter" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">avobenzone</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab33">
+    <rdf:first rdf:nodeID="nafeea93c250846028da2da4b1603379ab31" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SPFValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty" />
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty" />
+    <rdfs:domain rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer" />
+    <rdfs:label xml:lang="en">SPFValue</rdfs:label>
+    <rdfs:comment xml:lang="en">Sun protection factor as printed on the product.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab103">
+    <rdf:first rdf:nodeID="nafeea93c250846028da2da4b1603379ab100" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#MineralUVFilter">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#UVFilter" />
+    <rdfs:label xml:lang="en">mineral UV filter</rdfs:label>
+    <owl:disjointWith rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ChemicalUVFilter" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab49">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab50" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#IrritantContainingProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:label xml:lang="en">irritant-containing product</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="nafeea93c250846028da2da4b1603379ab30" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ZincOxide">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#MineralUVFilter" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">zinc oxide</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categorySerum">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ProductCategory" />
+    <rdfs:label xml:lang="en">serum</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab127">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab128" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab136">
+    <rdf:first rdf:nodeID="nafeea93c250846028da2da4b1603379ab134" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab66">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction" />
+    <owl:onProperty rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#containsIngredient" />
+    <owl:hasValue rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ZincPCA" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#manufacturedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty" />
+    <rdfs:domain rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:range rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Brand" />
+    <rdfs:label xml:lang="en">manufactured by</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab4">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Sunscreen" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab5" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SebumRegulatingAgent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">sebum-regulating agent</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology" />
+    <rdfs:label xml:lang="en">Smart Beauty &amp; Skincare Advisor Ontology, version 3</rdfs:label>
+    <rdfs:comment xml:lang="en">Knowledge-representation and reasoning model for an educational skincare product advisor. Project 2, CF321 Fundamentals of Artificial Intelligence.</rdfs:comment>
+    <owl:versionInfo>3.0</owl:versionInfo>
+    <dcterms:creator>Nourhan Mohamed (24030041)</dcterms:creator>
+    <owl:versionIRI rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3/3.0" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab6">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Treatment" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#UVFilter">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">UV filter</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab130">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction" />
+    <owl:onProperty rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#hasCategory" />
+    <owl:hasValue rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categoryMoisturizer" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab47">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <owl:intersectionOf rdf:nodeID="nafeea93c250846028da2da4b1603379ab49" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab68">
+    <rdf:first rdf:nodeID="nafeea93c250846028da2da4b1603379ab66" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab140">
+    <rdf:first rdf:nodeID="nafeea93c250846028da2da4b1603379ab138" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Neutrogena">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Brand" />
+    <rdfs:label xml:lang="en">Neutrogena</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab99">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction" />
+    <owl:onProperty rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#suitableForSkinType" />
+    <owl:hasValue rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#oilySkin" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab32">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab33" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab64">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <owl:unionOf rdf:nodeID="nafeea93c250846028da2da4b1603379ab67" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab80">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <owl:intersectionOf rdf:nodeID="nafeea93c250846028da2da4b1603379ab82" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab10">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#combinationSkin" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab11" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab30">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <owl:intersectionOf rdf:nodeID="nafeea93c250846028da2da4b1603379ab32" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab112">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ExfoliatingAcid" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Serum">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <rdfs:subClassOf rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:label xml:lang="en">serum</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="nafeea93c250846028da2da4b1603379ab137" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab101">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab102" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab13">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent" />
+    <owl:members rdf:nodeID="nafeea93c250846028da2da4b1603379ab14" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab132">
+    <rdf:first rdf:nodeID="nafeea93c250846028da2da4b1603379ab130" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab11">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#normalSkin" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab12" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab3">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Moisturizer" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab4" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#CeraVe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Brand" />
+    <rdfs:label xml:lang="en">CeraVe</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ZincPCA">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SebumRegulatingAgent" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">zinc PCA</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab78">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Sunscreen" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab79" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab43">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class" />
+    <owl:intersectionOf rdf:nodeID="nafeea93c250846028da2da4b1603379ab45" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab76">
+    <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50</xsd:minInclusive>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab62">
+    <rdf:first rdf:nodeID="nafeea93c250846028da2da4b1603379ab60" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab12">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#sensitiveSkin" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nafeea93c250846028da2da4b1603379ab82">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Sunscreen" />
+    <rdf:rest rdf:nodeID="nafeea93c250846028da2da4b1603379ab83" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ceraVePmFacialMoisturizingLotion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Moisturizer" />
+    <rdfs:label xml:lang="en">CeraVe PM Facial Moisturizing Lotion</rdfs:label>
+    <manufacturedBy rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#CeraVe" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Glycerin" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Niacinamide" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#CeramideNP" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Cholesterol" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#HyaluronicAcid" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Dimethicone" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#normalSkin" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#drySkin" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#combinationSkin" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#oilySkin" />
+    <targetsConcern rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#drynessConcern" />
+    <productName>CeraVe PM Facial Moisturizing Lotion</productName>
+    <productDescription>Lightweight oil-free night moisturizer with niacinamide, three ceramides, hyaluronic acid and glycerin; CeraVe states all skin types and no added fragrance.</productDescription>
+    <price rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">19.99</price>
+    <fragranceFree rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</fragranceFree>
+    <sourceURL rdf:resource="https://www.cerave.com/skincare/moisturizers/pm-facial-moisturizing-lotion" />
+    <sourceCheckedOn>2026-12-12</sourceCheckedOn>
+    <hasCategory rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categoryMoisturizer" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#LeaveOnProduct" />
+    <priceCurrency>USD</priceCurrency>
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#sensitiveSkin" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ceraVeAcneControlGel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Treatment" />
+    <rdfs:label xml:lang="en">CeraVe Acne Control Gel</rdfs:label>
+    <manufacturedBy rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#CeraVe" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SalicylicAcid" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Glycerin" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Niacinamide" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#CeramideNP" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#HyaluronicAcid" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Cholesterol" />
+    <suitableForSkinType rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#oilySkin" />
+    <targetsConcern rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#acneConcern" />
+    <targetsConcern rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#enlargedPoresConcern" />
+    <productName>CeraVe Acne Control Gel</productName>
+    <productDescription>Daily 2% salicylic acid gel with glycolic and lactic acids, niacinamide and three ceramides; CeraVe states acne-prone oily skin and no added fragrance.</productDescription>
+    <price rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">20.99</price>
+    <fragranceFree rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</fragranceFree>
+    <sourceURL rdf:resource="https://www.cerave.com/Skincare/Acne/acne-control-gel" />
+    <sourceCheckedOn>2026-12-12</sourceCheckedOn>
+    <hasCategory rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categoryTreatment" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#LeaveOnProduct" />
+    <priceCurrency>USD</priceCurrency>
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#GlycolicAcid" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#LacticAcid" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ceraVeResurfacingRetinolSerum">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Serum" />
+    <rdfs:label xml:lang="en">CeraVe Resurfacing Retinol Serum</rdfs:label>
+    <manufacturedBy rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#CeraVe" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Retinol" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Niacinamide" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#CeramideNP" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Cholesterol" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#HyaluronicAcid" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Dimethicone" />
+    <targetsConcern rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#unevenToneConcern" />
+    <targetsConcern rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#enlargedPoresConcern" />
+    <targetsConcern rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#signsOfAgingConcern" />
+    <productName>CeraVe Resurfacing Retinol Serum</productName>
+    <productDescription>Encapsulated retinol serum with niacinamide and three ceramides; CeraVe states it reduces post-acne marks, minimizes pores and improves texture. No skin type is stated on the page.</productDescription>
+    <price rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">21.99</price>
+    <fragranceFree rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</fragranceFree>
+    <sourceURL rdf:resource="https://www.cerave.com/skincare/facial-serums/resurfacing-retinol-serum" />
+    <sourceCheckedOn>2026-12-12</sourceCheckedOn>
+    <hasCategory rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categorySerum" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#LeaveOnProduct" />
+    <priceCurrency>USD</priceCurrency>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#eltaMdUvSport50">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Sunscreen" />
+    <rdfs:label xml:lang="en">EltaMD UV Sport Broad-Spectrum SPF 50+</rdfs:label>
+    <manufacturedBy rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#EltaMD" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ZincOxide" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Octinoxate" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Octisalate" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Tocopherol" />
+    <targetsConcern rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#sunDamageConcern" />
+    <productName>EltaMD UV Sport Broad-Spectrum SPF 50+</productName>
+    <productDescription>Water-resistant hybrid sunscreen with 9% zinc oxide, 7.5% octinoxate and 5% octisalate plus tocopheryl acetate (vitamin E); EltaMD states fragrance free. The page states no skin type.</productDescription>
+    <price rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">32.00</price>
+    <SPFValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50</SPFValue>
+    <fragranceFree rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</fragranceFree>
+    <sourceURL rdf:resource="https://eltamd.com/products/eltamd-uv-sport-broad-spectrum-spf-50" />
+    <sourceCheckedOn>2026-12-12</sourceCheckedOn>
+    <hasCategory rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categorySunscreen" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#LeaveOnProduct" />
+    <priceCurrency>USD</priceCurrency>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#neutrogenaRapidWrinkleRepairNightMoisturizer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Moisturizer" />
+    <rdfs:label xml:lang="en">Neutrogena Rapid Wrinkle Repair Retinol Night Moisturizer</rdfs:label>
+    <manufacturedBy rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Neutrogena" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Retinol" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Glycerin" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Dimethicone" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#HyaluronicAcid" />
+    <containsIngredient rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Fragrance" />
+    <targetsConcern rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#signsOfAgingConcern" />
+    <targetsConcern rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#unevenToneConcern" />
+    <productName>Neutrogena Rapid Wrinkle Repair Retinol Night Moisturizer</productName>
+    <productDescription>Retinol night moisturizer with hyaluronic acid, glycerin and dimethicone; the INCI list includes fragrance. The page states no skin type and no price.</productDescription>
+    <fragranceFree rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</fragranceFree>
+    <sourceURL rdf:resource="https://www.neutrogena.com/products/skincare/rapid-wrinkle-repair-night-face-moisturizer-with-retinol-hyaluronic-acid/6802122" />
+    <sourceCheckedOn>2026-12-12</sourceCheckedOn>
+    <hasCategory rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#categoryMoisturizer" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#LeaveOnProduct" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#GlycolicAcid">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ExfoliatingAcid" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">glycolic acid (AHA)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#LacticAcid">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ExfoliatingAcid" />
+    <rdf:type rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ActiveIngredient" />
+    <rdfs:label xml:lang="en">lactic acid (AHA)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="ruleBarrierDrySkin">
+    <owl:onProperty rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#inferredSkinTypeAssociation" />
+    <owl:hasValue rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#drySkin" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#priceCurrency">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty" />
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty" />
+    <rdfs:domain rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+    <rdfs:label xml:lang="en">priceCurrency</rdfs:label>
+    <rdfs:comment xml:lang="en">ISO 4217 code of the currency the price is shown in on the brand page (USD for all priced products, checked 2026-12-12).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="disjointTop">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses" />
+    <owl:members rdf:nodeID="disjointTopL0" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="disjointTopL0">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkincareProduct" />
+    <rdf:rest rdf:nodeID="disjointTopL1" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="disjointTopL1">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Ingredient" />
+    <rdf:rest rdf:nodeID="disjointTopL2" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="disjointTopL2">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#Brand" />
+    <rdf:rest rdf:nodeID="disjointTopL3" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="disjointTopL3">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkinType" />
+    <rdf:rest rdf:nodeID="disjointTopL4" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="disjointTopL4">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#SkinConcern" />
+    <rdf:rest rdf:nodeID="disjointTopL5" />
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="disjointTopL5">
+    <rdf:first rdf:resource="http://www.iu.edu.eg/cf321/smart-beauty-skincare-advisor/v3#ProductCategory" />
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil" />
+  </rdf:Description>
+</rdf:RDF>

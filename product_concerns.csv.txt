@@ -1,0 +1,31 @@
+product_id,product_name,concern_id,concern_id_label
+ceraVeAcneControlGel,CeraVe Acne Control Gel,acneConcern,acne and blemishes
+ceraVeAcneControlGel,CeraVe Acne Control Gel,enlargedPoresConcern,enlarged pores and congestion
+ceraVeHydratingFacialCleanser,CeraVe Hydrating Facial Cleanser,drynessConcern,dryness and dehydration
+ceraVeHydratingMineralSunscreen50,CeraVe Hydrating Mineral Sunscreen SPF 50,sunDamageConcern,sun damage
+ceraVeHydratingMineralSunscreen50,CeraVe Hydrating Mineral Sunscreen SPF 50,drynessConcern,dryness and dehydration
+ceraVeMoisturizingCream,CeraVe Moisturizing Cream,drynessConcern,dryness and dehydration
+ceraVePmFacialMoisturizingLotion,CeraVe PM Facial Moisturizing Lotion,drynessConcern,dryness and dehydration
+ceraVeResurfacingRetinolSerum,CeraVe Resurfacing Retinol Serum,unevenToneConcern,uneven skin tone and discoloration
+ceraVeResurfacingRetinolSerum,CeraVe Resurfacing Retinol Serum,enlargedPoresConcern,enlarged pores and congestion
+ceraVeResurfacingRetinolSerum,CeraVe Resurfacing Retinol Serum,signsOfAgingConcern,fine lines and signs of aging
+cetaphilGentleSkinCleanser,Cetaphil Gentle Skin Cleanser,drynessConcern,dryness and dehydration
+cetaphilMoisturizingCream,Cetaphil Moisturizing Cream,drynessConcern,dryness and dehydration
+eltaMdUvClear46,EltaMD UV Clear Broad-Spectrum SPF 46,acneConcern,acne and blemishes
+eltaMdUvClear46,EltaMD UV Clear Broad-Spectrum SPF 46,unevenToneConcern,uneven skin tone and discoloration
+eltaMdUvSport50,EltaMD UV Sport Broad-Spectrum SPF 50+,sunDamageConcern,sun damage
+laRochePosayAntheliosMeltInMilk60,La Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60,sunDamageConcern,sun damage
+laRochePosayTolerianeDoubleRepair,La Roche-Posay Toleriane Double Repair Face Moisturizer,drynessConcern,dryness and dehydration
+laRochePosayTolerianeHydratingCleanser,La Roche-Posay Toleriane Hydrating Gentle Cleanser,drynessConcern,dryness and dehydration
+neutrogenaHydroBoostWaterGel,Neutrogena Hydro Boost Water Gel,drynessConcern,dryness and dehydration
+neutrogenaRapidWrinkleRepairNightMoisturizer,Neutrogena Rapid Wrinkle Repair Retinol Night Moisturizer,signsOfAgingConcern,fine lines and signs of aging
+neutrogenaRapidWrinkleRepairNightMoisturizer,Neutrogena Rapid Wrinkle Repair Retinol Night Moisturizer,unevenToneConcern,uneven skin tone and discoloration
+neutrogenaUltraSheerDryTouch70,Neutrogena Ultra Sheer Dry-Touch Sunscreen SPF 70,sunDamageConcern,sun damage
+paulasChoice2BhaLiquidExfoliant,Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant,acneConcern,acne and blemishes
+paulasChoice2BhaLiquidExfoliant,Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant,enlargedPoresConcern,enlarged pores and congestion
+theOrdinaryHyaluronicAcid2B5,The Ordinary Hyaluronic Acid 2% + B5,drynessConcern,dryness and dehydration
+theOrdinaryNiacinamide10Zinc1,The Ordinary Niacinamide 10% + Zinc 1%,enlargedPoresConcern,enlarged pores and congestion
+theOrdinaryNiacinamide10Zinc1,The Ordinary Niacinamide 10% + Zinc 1%,acneConcern,acne and blemishes
+theOrdinaryRetinol05Squalane,The Ordinary Retinol 0.5% in Squalane,signsOfAgingConcern,fine lines and signs of aging
+theOrdinaryRetinol05Squalane,The Ordinary Retinol 0.5% in Squalane,drynessConcern,dryness and dehydration
+theOrdinaryRetinol05Squalane,The Ordinary Retinol 0.5% in Squalane,unevenToneConcern,uneven skin tone and discoloration
